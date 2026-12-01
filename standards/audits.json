@@ -387,6 +387,18 @@
       },
       {
         "key": "link-text",
+        "wcag": {
+          "level": "AAA",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "2.4.9",
+              "name": "Link Purpose (Link Only)",
+              "id": "link-purpose-link-only"
+            }
+          ]
+        },
         "scorekey": "link-text",
         "displayName": "Link text",
         "tag": "link-text",
@@ -515,6 +527,17 @@
       },
       {
         "key": "aria-allowed-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[aria-*] attributes match their roles",
         "tag": "aria-allowed-attr",
         "description": "Accessibility attributes are only used where they are supported.",
@@ -579,6 +602,17 @@
       },
       {
         "key": "aria-command-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "button, link, and menuitem elements have accessible names",
         "tag": "aria-command-name",
         "description": "Buttons, links, and menu items have labels that screen readers can announce.",
@@ -611,6 +645,17 @@
       },
       {
         "key": "aria-conditional-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA attributes are used as specified for the element's role",
         "tag": "aria-conditional-attr",
         "description": "Accessibility attributes are only used when the element's role allows them.",
@@ -643,6 +688,17 @@
       },
       {
         "key": "aria-deprecated-role",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Deprecated ARIA roles were not used",
         "tag": "aria-deprecated-role",
         "description": "Accessibility roles use current, supported values.",
@@ -675,6 +731,18 @@
       },
       {
         "key": "aria-dialog-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Elements with role=\"dialog\" or role=\"alertdialog\" have accessible names",
         "tag": "aria-dialog-name",
         "description": "Dialog boxes have labels so screen readers can describe their purpose.",
@@ -707,6 +775,22 @@
       },
       {
         "key": "aria-hidden-body",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            },
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
         "tag": "aria-hidden-body",
         "description": "The page body is not hidden from screen readers.",
@@ -739,6 +823,17 @@
       },
       {
         "key": "aria-hidden-focus",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[aria-hidden=\"true\"] elements do not contain focusable descendents",
         "tag": "aria-hidden-focus",
         "description": "Interactive elements are not hidden from screen reader users.",
@@ -771,6 +866,17 @@
       },
       {
         "key": "aria-input-field-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA input fields have accessible names",
         "tag": "aria-input-field-name",
         "description": "Form input fields have labels that screen readers can announce.",
@@ -803,6 +909,17 @@
       },
       {
         "key": "aria-meter-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            }
+          ]
+        },
         "displayName": "ARIA meter elements have accessible names",
         "tag": "aria-meter-name",
         "description": "Meter elements have labels so screen readers can announce their value.",
@@ -835,6 +952,17 @@
       },
       {
         "key": "aria-progressbar-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            }
+          ]
+        },
         "displayName": "ARIA progressbar elements have accessible names",
         "tag": "aria-progressbar-name",
         "description": "Progress bars have labels so screen readers can describe their status.",
@@ -867,6 +995,17 @@
       },
       {
         "key": "aria-prohibited-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Elements use only permitted ARIA attributes",
         "tag": "aria-prohibited-attr",
         "description": "Accessibility attributes are not used where they are prohibited.",
@@ -899,6 +1038,17 @@
       },
       {
         "key": "aria-required-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[role]s have all required [aria-*] attributes",
         "tag": "aria-required-attr",
         "description": "Accessibility roles include all required attributes so screen readers can describe the element.",
@@ -931,6 +1081,17 @@
       },
       {
         "key": "aria-required-children",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "Elements with an ARIA [role] that require children to contain a specific [role] have all required children",
         "tag": "aria-required-children",
         "description": "Interactive groups contain all the child elements they need to work correctly.",
@@ -963,6 +1124,17 @@
       },
       {
         "key": "aria-required-parent",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "[role]s are contained by their required parent element",
         "tag": "aria-required-parent",
         "description": "Interactive elements are nested inside the correct parent container.",
@@ -995,6 +1167,17 @@
       },
       {
         "key": "aria-roles",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[role] values are valid",
         "tag": "aria-roles",
         "description": "Accessibility roles use valid, recognized values.",
@@ -1059,6 +1242,17 @@
       },
       {
         "key": "aria-toggle-field-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA toggle fields have accessible names",
         "tag": "aria-toggle-field-name",
         "description": "Toggle controls have labels that screen readers can announce.",
@@ -1091,6 +1285,17 @@
       },
       {
         "key": "aria-tooltip-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA tooltip elements have accessible names",
         "tag": "aria-tooltip-name",
         "description": "Tooltips have labels so screen readers can describe their content.",
@@ -1123,6 +1328,18 @@
       },
       {
         "key": "aria-treeitem-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA treeitem elements have accessible names",
         "tag": "aria-treeitem-name",
         "description": "Tree navigation items have labels that screen readers can announce.",
@@ -1155,6 +1372,17 @@
       },
       {
         "key": "aria-valid-attr-value",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[aria-*] attributes have valid values",
         "tag": "aria-valid-attr-value",
         "description": "Accessibility attributes use valid values so screen readers can interpret them.",
@@ -1187,6 +1415,17 @@
       },
       {
         "key": "aria-valid-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "[aria-*] attributes are valid and not misspelled",
         "tag": "aria-valid-attr",
         "description": "Accessibility attributes use valid, recognized names.",
@@ -1219,6 +1458,17 @@
       },
       {
         "key": "button-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Buttons have an accessible name",
         "tag": "button-name",
         "description": "Buttons have labels so screen readers can describe their action.",
@@ -1251,6 +1501,17 @@
       },
       {
         "key": "bypass",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.4.1",
+              "name": "Bypass Blocks",
+              "id": "bypass-blocks"
+            }
+          ]
+        },
         "displayName": "The page contains a heading, skip link, or landmark region",
         "tag": "bypass",
         "description": "The page has a skip link so keyboard users can bypass repeated navigation.",
@@ -1283,6 +1544,17 @@
       },
       {
         "key": "color-contrast",
+        "wcag": {
+          "level": "AA",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.4.3",
+              "name": "Contrast (Minimum)",
+              "id": "contrast-minimum"
+            }
+          ]
+        },
         "displayName": "Background and foreground colors have a sufficient contrast ratio",
         "tag": "color-contrast",
         "description": "Text and background colors meet minimum contrast ratios.",
@@ -1315,6 +1587,17 @@
       },
       {
         "key": "definition-list",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "<dl>'s contain only properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
         "tag": "definition-list",
         "description": "Definition lists use correct markup so screen readers can announce them properly.",
@@ -1347,6 +1630,17 @@
       },
       {
         "key": "dlitem",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "Definition list items are wrapped in <dl> elements",
         "tag": "dlitem",
         "description": "Definition list items are nested inside the correct parent element.",
@@ -1379,6 +1673,17 @@
       },
       {
         "key": "document-title",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.4.2",
+              "name": "Page Titled",
+              "id": "page-titled"
+            }
+          ]
+        },
         "displayName": "Document has a <title> element",
         "tag": "document-title",
         "description": "The page has a descriptive title visible in browser tabs and search results.",
@@ -1415,6 +1720,17 @@
       },
       {
         "key": "duplicate-id-aria",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "ARIA IDs are unique",
         "tag": "duplicate-id-aria",
         "description": "Each element has a unique ID so screen readers can reference it correctly.",
@@ -1447,6 +1763,17 @@
       },
       {
         "key": "form-field-multiple-labels",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "3.3.2",
+              "name": "Labels or Instructions",
+              "id": "labels-or-instructions"
+            }
+          ]
+        },
         "displayName": "No form fields have multiple labels",
         "tag": "form-field-multiple-labels",
         "description": "Each form field has only one label so screen readers announce it correctly.",
@@ -1479,6 +1806,17 @@
       },
       {
         "key": "frame-title",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "<frame> or <iframe> elements have a title",
         "tag": "frame-title",
         "description": "Embedded frames have titles so screen readers can describe their content.",
@@ -1547,6 +1885,17 @@
       },
       {
         "key": "html-has-lang",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "3.1.1",
+              "name": "Language of Page",
+              "id": "language-of-page"
+            }
+          ]
+        },
         "displayName": "<html> element has a [lang] attribute",
         "tag": "html-has-lang",
         "description": "The page declares its language so screen readers use the correct voice.",
@@ -1579,6 +1928,17 @@
       },
       {
         "key": "html-lang-valid",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "3.1.1",
+              "name": "Language of Page",
+              "id": "language-of-page"
+            }
+          ]
+        },
         "displayName": "<html> element has a valid value for its [lang] attribute",
         "tag": "html-lang-valid",
         "description": "The page has a valid language code so screen readers pronounce content correctly.",
@@ -1611,6 +1971,17 @@
       },
       {
         "key": "html-xml-lang-mismatch",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "3.1.1",
+              "name": "Language of Page",
+              "id": "language-of-page"
+            }
+          ]
+        },
         "displayName": "<html> element has an [xml:lang] attribute with the same base language as the [lang] attribute",
         "tag": "html-xml-lang-mismatch",
         "description": "The page's language setting is consistent so screen readers pronounce content correctly.",
@@ -1643,6 +2014,17 @@
       },
       {
         "key": "image-alt",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            }
+          ]
+        },
         "displayName": "Image elements have [alt] attributes",
         "tag": "image-alt",
         "description": "Images have descriptive alt text or are marked as decorative.",
@@ -1711,6 +2093,17 @@
       },
       {
         "key": "input-button-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Input buttons have discernible text",
         "tag": "input-button-name",
         "description": "Input buttons have labels so screen readers can describe their action.",
@@ -1743,6 +2136,22 @@
       },
       {
         "key": "input-image-alt",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            },
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "<input type=\"image\"> elements have [alt] text",
         "tag": "input-image-alt",
         "description": "Image buttons have alt text that describes their action.",
@@ -1775,6 +2184,17 @@
       },
       {
         "key": "label",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Form elements have associated labels",
         "tag": "label",
         "description": "Form fields have labels so screen readers can identify them.",
@@ -1811,6 +2231,17 @@
       },
       {
         "key": "link-in-text-block",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.4.1",
+              "name": "Use of Color",
+              "id": "use-of-color"
+            }
+          ]
+        },
         "displayName": "Links are distinguishable without relying on color",
         "tag": "link-in-text-block",
         "description": "Links in body text are visually distinct from surrounding text, not by color alone.",
@@ -1843,6 +2274,22 @@
       },
       {
         "key": "link-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.4.4",
+              "name": "Link Purpose (In Context)",
+              "id": "link-purpose-in-context"
+            },
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Links have a discernible name",
         "tag": "link-name",
         "description": "Links have unique, descriptive text so users know where they go.",
@@ -1879,6 +2326,17 @@
       },
       {
         "key": "list",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "Lists contain only <li> elements and script supporting elements (<script> and <template>)",
         "tag": "list",
         "description": "Lists use correct markup so screen readers can announce them properly.",
@@ -1911,6 +2369,17 @@
       },
       {
         "key": "listitem",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "List items (<li>) are contained within <ul>, <ol> or <menu> parent elements",
         "tag": "listitem",
         "description": "List items are nested inside a valid parent list element.",
@@ -1943,6 +2412,17 @@
       },
       {
         "key": "meta-refresh",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.2.1",
+              "name": "Timing Adjustable",
+              "id": "timing-adjustable"
+            }
+          ]
+        },
         "displayName": "The document does not use <meta http-equiv=\"refresh\">",
         "tag": "meta-refresh",
         "description": "The page does not use automatic refresh or redirect tags.",
@@ -1975,6 +2455,17 @@
       },
       {
         "key": "meta-viewport",
+        "wcag": {
+          "level": "AA",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.4.4",
+              "name": "Resize Text",
+              "id": "resize-text"
+            }
+          ]
+        },
         "displayName": "[user-scalable=\"no\"] is not used in the <meta name=\"viewport\"> element and the [maximum-scale] attribute is not less than 5",
         "tag": "meta-viewport",
         "description": "The page allows users to zoom in on mobile devices.",
@@ -2007,6 +2498,17 @@
       },
       {
         "key": "object-alt",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            }
+          ]
+        },
         "displayName": "<object> elements have alternate text",
         "tag": "object-alt",
         "description": "Embedded objects have alt text so screen readers can describe their content.",
@@ -2039,6 +2541,17 @@
       },
       {
         "key": "select-name",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "4.1.2",
+              "name": "Name, Role, Value",
+              "id": "name-role-value"
+            }
+          ]
+        },
         "displayName": "Select elements have associated label elements",
         "tag": "select-name",
         "description": "Dropdown menus have labels so screen readers can identify them.",
@@ -2171,6 +2684,17 @@
       },
       {
         "key": "target-size",
+        "wcag": {
+          "level": "AA",
+          "version": "2.2",
+          "criteria": [
+            {
+              "num": "2.5.8",
+              "name": "Target Size (Minimum)",
+              "id": "target-size-minimum"
+            }
+          ]
+        },
         "displayName": "Touch targets have sufficient size and spacing",
         "tag": "target-size",
         "description": "Buttons and interactive elements are large enough to tap easily on touch screens.",
@@ -2203,6 +2727,17 @@
       },
       {
         "key": "td-headers-attr",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "Cells in a <table> element that use the [headers] attribute refer to table cells within the same table",
         "tag": "td-headers-attr",
         "description": "Table data cells correctly reference their header cells.",
@@ -2235,6 +2770,17 @@
       },
       {
         "key": "th-has-data-cells",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "<th> elements and elements with [role=\"columnheader\"/\"rowheader\"] have data cells they describe",
         "tag": "th-has-data-cells",
         "description": "Table headers have associated data cells.",
@@ -2267,6 +2813,17 @@
       },
       {
         "key": "valid-lang",
+        "wcag": {
+          "level": "AA",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "3.1.2",
+              "name": "Language of Parts",
+              "id": "language-of-parts"
+            }
+          ]
+        },
         "displayName": "[lang] attributes have a valid value",
         "tag": "valid-lang",
         "description": "Language codes on page elements are valid so screen readers pronounce content correctly.",
@@ -2299,6 +2856,17 @@
       },
       {
         "key": "video-caption",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.2.2",
+              "name": "Captions (Prerecorded)",
+              "id": "captions-prerecorded"
+            }
+          ]
+        },
         "displayName": "<video> elements contain a <track> element with [kind=\"captions\"]",
         "tag": "video-caption",
         "description": "Videos include captions for users who are deaf or hard of hearing.",
@@ -2363,6 +2931,17 @@
       },
       {
         "key": "identical-links-same-purpose",
+        "wcag": {
+          "level": "AAA",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.4.9",
+              "name": "Link Purpose (Link Only)",
+              "id": "link-purpose-link-only"
+            }
+          ]
+        },
         "displayName": "Identical links have the same purpose",
         "tag": "identical-links-same-purpose",
         "description": "Links to the same destination have consistent text across the page.",
@@ -2427,6 +3006,17 @@
       },
       {
         "key": "label-content-name-mismatch",
+        "wcag": {
+          "level": "A",
+          "version": "2.1",
+          "criteria": [
+            {
+              "num": "2.5.3",
+              "name": "Label in Name",
+              "id": "label-in-name"
+            }
+          ]
+        },
         "displayName": "Elements with visible text labels have matching accessible names",
         "tag": "label-content-name-mismatch",
         "description": "A button or link's visible label matches what screen readers announce.",
@@ -2459,6 +3049,17 @@
       },
       {
         "key": "table-fake-caption",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption",
         "tag": "table-fake-caption",
         "description": "Tables use the caption element to label their content.",
@@ -2491,6 +3092,17 @@
       },
       {
         "key": "td-has-header",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ]
+        },
         "displayName": "<td> elements in a large <table> have one or more table headers",
         "tag": "td-has-header",
         "description": "Each cell in a large table is linked to a header so screen readers can navigate it.",
@@ -2660,6 +3272,17 @@
     "attributes": [
       {
         "key": "title",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "criteria": [
+            {
+              "num": "2.4.2",
+              "name": "Page Titled",
+              "id": "page-titled"
+            }
+          ]
+        },
         "scorekey": "title",
         "displayName": "Page title",
         "tag": "<title>",
@@ -3500,6 +4123,18 @@
       },
       {
         "key": "paste-preventing-inputs",
+        "wcag": {
+          "level": "AA",
+          "version": "2.2",
+          "related": true,
+          "criteria": [
+            {
+              "num": "3.3.8",
+              "name": "Accessible Authentication (Minimum)",
+              "id": "accessible-authentication-minimum"
+            }
+          ]
+        },
         "scorekey": "paste-preventing-inputs",
         "displayName": "Paste preventing inputs",
         "tag": "paste-preventing-inputs",
@@ -3634,6 +4269,18 @@
     "attributes": [
       {
         "key": "reading-level",
+        "wcag": {
+          "level": "AAA",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "3.1.5",
+              "name": "Reading Level",
+              "id": "reading-level"
+            }
+          ]
+        },
         "scorekey": "reading-level",
         "displayName": "Reading level",
         "tag": "",
