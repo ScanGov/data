@@ -90,6 +90,25 @@ The lightrunner extracts the main text of each English page (unfluff, after drop
 
 The pass/fail boolean the lightrunner still sends (`usability.attributes.readability` in stored data) is a fallback for rows that predate `readabilityInfo`. Keeping the threshold in the auditor means a per-site formula or grade target can be applied without re-auditing.
 
+## WCAG levels
+
+An attribute can carry a `wcag` field naming the WCAG success criteria that a failure of the audit fails:
+
+```json
+"wcag": {
+  "level": "AA",
+  "version": "2.2",
+  "criteria": [{ "num": "2.5.8", "name": "Target Size (Minimum)", "id": "target-size-minimum" }]
+}
+```
+
+- `level` is the lowest level among the criteria. `version` is the WCAG version that introduced that criterion.
+- `id` is the W3C slug: `https://www.w3.org/WAI/WCAG22/Understanding/<id>`.
+- `"related": true` marks a mapping made by hand, where the audit overlaps the criterion but a failed audit does not always fail it. Sites word these as "Related to".
+- Attributes with no field have no WCAG criterion. That includes the axe rules tagged `best-practice`.
+
+The field is written by `scripts/apply-wcag-levels.js`, which holds the mapping and its sources. Change the mapping there and re-run it; do not edit the field by hand.
+
 ## Global (sitewide) vs per-page attributes
 
 Most attributes are checked per page and aggregated. Sitewide attributes (`"sitewide": true` in audits.json) are checked once per domain by `augmentsitedata`, stored on the domains table, excluded from per-page scoring by the `globalAttributes` list in `transform.mjs`, and injected at domain level by `scorerecords.mjs`:
@@ -121,3 +140,4 @@ Enforced by `scripts/check-standards.js`:
 3. Every `topics[]` value in `guidance.json` must match a top-level key in `audits.json`
 4. `displayName` values in cross-references must match the canonical `displayName` in the target file
 5. Every attribute's `scorekey` must equal its `key`, and no attribute key may equal a topic key (standards.scangov.org builds `/<topic>/` and `/<attribute>/` at the same path level)
+6. An attribute's optional `wcag` field must have a `level` (A, AA or AAA), a `version` and at least one criterion with `num`, `name` and `id`
