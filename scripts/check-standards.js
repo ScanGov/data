@@ -8,6 +8,9 @@
 //   5. every attribute's scorekey equals its key (the auditor and my.scangov.com
 //      syncs refuse the file otherwise), and no attribute key is also a topic key
 //      (standards.scangov.org builds /<topic>/ and /<attribute>/ at the same level)
+//   6. an attribute's optional wcag field has a level of A, AA or AAA, a version,
+//      and at least one criterion with num, name and id (written by
+//      scripts/apply-wcag-levels.js)
 // Exits non-zero with every violation listed.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -28,6 +31,15 @@ for (const topic of topics) {
     attributes.set(attr.key, { topic, attr })
     if (attr.scorekey !== undefined && attr.scorekey !== attr.key) problems.push(`${topic}/${attr.key}: scorekey "${attr.scorekey}" must equal key`)
     if (topics.includes(attr.key)) problems.push(`${topic}/${attr.key}: attribute key collides with topic key ${attr.key}`)
+    if (attr.wcag !== undefined) {
+      const w = attr.wcag
+      if (!['A', 'AA', 'AAA'].includes(w.level)) problems.push(`${topic}/${attr.key}: wcag.level "${w.level}" must be A, AA or AAA`)
+      if (!['2.0', '2.1', '2.2'].includes(w.version)) problems.push(`${topic}/${attr.key}: wcag.version "${w.version}" must be 2.0, 2.1 or 2.2`)
+      if (!Array.isArray(w.criteria) || !w.criteria.length) problems.push(`${topic}/${attr.key}: wcag.criteria must list at least one criterion`)
+      for (const c of w.criteria || []) {
+        if (!/^\d\.\d\.\d+$/.test(c.num || '') || !c.name || !c.id) problems.push(`${topic}/${attr.key}: wcag criterion ${JSON.stringify(c)} needs num, name and id`)
+      }
+    }
   }
 }
 
