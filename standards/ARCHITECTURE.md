@@ -98,14 +98,19 @@ An attribute can carry a `wcag` field naming the WCAG success criteria that a fa
 "wcag": {
   "level": "AA",
   "version": "2.2",
-  "criteria": [{ "num": "2.5.8", "name": "Target Size (Minimum)", "id": "target-size-minimum" }]
+  "criteria": [{ "num": "2.5.8", "name": "Target Size (Minimum)", "id": "target-size-minimum" }],
+  "basis": "axe",
+  "evidence": [{ "label": "Deque: axe-core rule target-size", "url": "https://dequeuniversity.com/rules/axe/4.10/target-size" }]
 }
 ```
 
 - `level` is the lowest level among the criteria. `version` is the WCAG version that introduced that criterion.
 - `id` is the W3C slug: `https://www.w3.org/WAI/WCAG22/Understanding/<id>`.
 - `"related": true` marks a mapping made by hand, where the audit overlaps the criterion but a failed audit does not always fail it. Sites word these as "Related to".
-- Attributes with no field have no WCAG criterion. That includes the axe rules tagged `best-practice`.
+- `basis` says where the mapping comes from: `axe` (the success criterion tag on the axe-core rule), `wcag-text` (our reading of the criterion) or `tools` (other testing tools or test baselines report the same check under the criterion). A related mapping never has the basis `axe`.
+- `evidence` lists the sources behind the mapping, each with a `label` and a `url`. An axe-based mapping links the Deque rule page and the W3C ACT rule where one exists.
+- `note` is one plain sentence on a mapping that has a caveat. Every related mapping has one. It may be shown to customers.
+- Attributes with no field have no WCAG criterion. That includes most of the axe rules tagged `best-practice`; five of them carry a related mapping.
 
 The field is written by `scripts/apply-wcag-levels.js`, which holds the mapping and its sources. Change the mapping there and re-run it; do not edit the field by hand.
 
@@ -140,4 +145,4 @@ Enforced by `scripts/check-standards.js`:
 3. Every `topics[]` value in `guidance.json` must match a top-level key in `audits.json`
 4. `displayName` values in cross-references must match the canonical `displayName` in the target file
 5. Every attribute's `scorekey` must equal its `key`, and no attribute key may equal a topic key (standards.scangov.org builds `/<topic>/` and `/<attribute>/` at the same path level)
-6. An attribute's optional `wcag` field must have a `level` (A, AA or AAA), a `version` and at least one criterion with `num`, `name` and `id`
+6. An attribute's optional `wcag` field must have a `level` (A, AA or AAA), a `version`, at least one criterion with `num`, `name` and `id`, a `basis`, at least one `evidence` link and, when `related`, a `note`

@@ -397,6 +397,18 @@
               "name": "Link Purpose (Link Only)",
               "id": "link-purpose-link-only"
             }
+          ],
+          "basis": "wcag-text",
+          "note": "Generic link text fails 2.4.9 when the link text alone does not say where the link goes. Level A (2.4.4) lets the surrounding text explain it.",
+          "evidence": [
+            {
+              "label": "W3C failure F84",
+              "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F84"
+            },
+            {
+              "label": "Understanding 2.4.4 Link Purpose (In Context)",
+              "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context"
+            }
           ]
         },
         "scorekey": "link-text",
@@ -536,6 +548,18 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-allowed-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr"
+            },
+            {
+              "label": "W3C ACT rule: ARIA state or property is permitted (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/5c01ea/"
+            }
           ]
         },
         "displayName": "[aria-*] attributes match their roles",
@@ -611,6 +635,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-command-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-command-name"
+            },
+            {
+              "label": "W3C ACT rule: Button has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/"
+            }
           ]
         },
         "displayName": "button, link, and menuitem elements have accessible names",
@@ -653,6 +688,18 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-conditional-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-conditional-attr"
+            },
+            {
+              "label": "W3C ACT rule: ARIA state or property is permitted (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/5c01ea/"
             }
           ]
         },
@@ -697,6 +744,18 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-deprecated-role",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-deprecated-role"
+            },
+            {
+              "label": "W3C ACT rule: Role attribute has valid value",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/674b10/"
+            }
           ]
         },
         "displayName": "Deprecated ARIA roles were not used",
@@ -740,6 +799,22 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "wcag-text",
+          "note": "4.1.2 requires a name for user interface components. axe-core treats a dialog as a region of the screen, not a single control, so it does not tag this check 4.1.2.",
+          "evidence": [
+            {
+              "label": "WAI-ARIA 1.2: dialog role requires an accessible name",
+              "url": "https://www.w3.org/TR/wai-aria-1.2/#dialog"
+            },
+            {
+              "label": "IBM Equal Access: aria_widget_labelled (4.1.2 violation)",
+              "url": "https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_widget_labelled.ts"
+            },
+            {
+              "label": "axe-core pull request 2609: why the rule is a best practice",
+              "url": "https://github.com/dequelabs/axe-core/pull/2609"
             }
           ]
         },
@@ -789,6 +864,13 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-hidden-body",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-hidden-body"
+            }
           ]
         },
         "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
@@ -831,6 +913,17 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-hidden-focus",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-hidden-focus"
+            },
+            {
+              "label": "W3C ACT rule: Element with aria-hidden has no content in sequential focus navigation",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/"
             }
           ]
         },
@@ -875,6 +968,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-input-field-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-input-field-name"
+            },
+            {
+              "label": "W3C ACT rule: Form field has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/e086e5/"
+            }
           ]
         },
         "displayName": "ARIA input fields have accessible names",
@@ -917,6 +1021,13 @@
               "num": "1.1.1",
               "name": "Non-text Content",
               "id": "non-text-content"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-meter-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-meter-name"
             }
           ]
         },
@@ -961,6 +1072,13 @@
               "name": "Non-text Content",
               "id": "non-text-content"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-progressbar-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-progressbar-name"
+            }
           ]
         },
         "displayName": "ARIA progressbar elements have accessible names",
@@ -1003,6 +1121,18 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-prohibited-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr"
+            },
+            {
+              "label": "W3C ACT rule: ARIA state or property is permitted (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/5c01ea/"
             }
           ]
         },
@@ -1047,6 +1177,18 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-required-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-required-attr"
+            },
+            {
+              "label": "W3C ACT rule: Element with role attribute has required states and properties",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/4e8ab6/"
+            }
           ]
         },
         "displayName": "[role]s have all required [aria-*] attributes",
@@ -1089,6 +1231,21 @@
               "num": "1.3.1",
               "name": "Info and Relationships",
               "id": "info-and-relationships"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-required-children",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-required-children"
+            },
+            {
+              "label": "W3C ACT rule: ARIA required owned elements (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/bc4a75/"
+            },
+            {
+              "label": "W3C ACT rule: ARIA required context role (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/ff89c9/"
             }
           ]
         },
@@ -1133,6 +1290,17 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-required-parent",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent"
+            },
+            {
+              "label": "W3C ACT rule: ARIA required context role (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/ff89c9/"
+            }
           ]
         },
         "displayName": "[role]s are contained by their required parent element",
@@ -1175,6 +1343,18 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-roles",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-roles"
+            },
+            {
+              "label": "W3C ACT rule: Role attribute has valid value",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/674b10/"
             }
           ]
         },
@@ -1251,6 +1431,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-toggle-field-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-toggle-field-name"
+            },
+            {
+              "label": "W3C ACT rule: Form field has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/e086e5/"
+            }
           ]
         },
         "displayName": "ARIA toggle fields have accessible names",
@@ -1293,6 +1484,13 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-tooltip-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-tooltip-name"
             }
           ]
         },
@@ -1338,6 +1536,22 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "wcag-text",
+          "note": "An unnamed tree item fails 4.1.2 only when it can receive focus. This check also fails tree items that cannot.",
+          "evidence": [
+            {
+              "label": "WAI-ARIA 1.2: treeitem role requires an accessible name",
+              "url": "https://www.w3.org/TR/wai-aria-1.2/#treeitem"
+            },
+            {
+              "label": "IBM Equal Access: aria_widget_labelled (4.1.2 violation)",
+              "url": "https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_widget_labelled.ts"
+            },
+            {
+              "label": "axe-core issue 2778: proposal to make this a WCAG rule",
+              "url": "https://github.com/dequelabs/axe-core/issues/2778"
+            }
           ]
         },
         "displayName": "ARIA treeitem elements have accessible names",
@@ -1380,6 +1594,18 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check says it is not required for WCAG conformance at any level. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-valid-attr-value",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-valid-attr-value"
+            },
+            {
+              "label": "W3C ACT rule: ARIA state or property has valid value",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/6a7281/"
             }
           ]
         },
@@ -1424,6 +1650,18 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule for this check lists 4.1.2 as less strict than the rule: some pages that fail the check still meet the criterion. axe-core and Deque map it to 4.1.2.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule aria-valid-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/aria-valid-attr"
+            },
+            {
+              "label": "W3C ACT rule: ARIA attribute is defined in WAI-ARIA",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/5f99a7/"
+            }
           ]
         },
         "displayName": "[aria-*] attributes are valid and not misspelled",
@@ -1466,6 +1704,21 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule button-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/button-name"
+            },
+            {
+              "label": "W3C ACT rule: Button has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/"
+            },
+            {
+              "label": "W3C ACT rule: Menuitem has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/m6b1q3/"
             }
           ]
         },
@@ -1510,6 +1763,17 @@
               "name": "Bypass Blocks",
               "id": "bypass-blocks"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule bypass",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/bypass"
+            },
+            {
+              "label": "W3C ACT rule: Bypass Blocks of Repeated Content (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/cf77f2/"
+            }
           ]
         },
         "displayName": "The page contains a heading, skip link, or landmark region",
@@ -1552,6 +1816,17 @@
               "num": "1.4.3",
               "name": "Contrast (Minimum)",
               "id": "contrast-minimum"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule color-contrast",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/color-contrast"
+            },
+            {
+              "label": "W3C ACT rule: Text has minimum contrast",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/afw4f7/"
             }
           ]
         },
@@ -1596,6 +1871,13 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule definition-list",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/definition-list"
+            }
           ]
         },
         "displayName": "<dl>'s contain only properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
@@ -1639,6 +1921,13 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule dlitem",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/dlitem"
+            }
           ]
         },
         "displayName": "Definition list items are wrapped in <dl> elements",
@@ -1681,6 +1970,17 @@
               "num": "2.4.2",
               "name": "Page Titled",
               "id": "page-titled"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule document-title",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/document-title"
+            },
+            {
+              "label": "W3C ACT rule: HTML page has non-empty title",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/2779a5/"
             }
           ]
         },
@@ -1729,6 +2029,18 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "note": "The mapping rests on axe-core. The W3C test rule it cites covered 4.1.1 Parsing, which WCAG 2.2 removed.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule duplicate-id-aria",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/duplicate-id-aria"
+            },
+            {
+              "label": "W3C ACT rule: Id attribute value is unique (deprecated)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/3ea0c8/"
+            }
           ]
         },
         "displayName": "ARIA IDs are unique",
@@ -1772,6 +2084,13 @@
               "name": "Labels or Instructions",
               "id": "labels-or-instructions"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule form-field-multiple-labels",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/form-field-multiple-labels"
+            }
           ]
         },
         "displayName": "No form fields have multiple labels",
@@ -1814,6 +2133,17 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule frame-title",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/frame-title"
+            },
+            {
+              "label": "W3C ACT rule: Iframe element has non-empty accessible name (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/cae760/"
             }
           ]
         },
@@ -1894,6 +2224,17 @@
               "name": "Language of Page",
               "id": "language-of-page"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule html-has-lang",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang"
+            },
+            {
+              "label": "W3C ACT rule: HTML page has lang attribute",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/b5c3f8/"
+            }
           ]
         },
         "displayName": "<html> element has a [lang] attribute",
@@ -1936,6 +2277,17 @@
               "num": "3.1.1",
               "name": "Language of Page",
               "id": "language-of-page"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule html-lang-valid",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/html-lang-valid"
+            },
+            {
+              "label": "W3C ACT rule: HTML page lang attribute has valid language tag",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/bf051a/"
             }
           ]
         },
@@ -1980,6 +2332,18 @@
               "name": "Language of Page",
               "id": "language-of-page"
             }
+          ],
+          "basis": "axe",
+          "note": "The W3C test rule is deprecated, because modern screen readers ignore xml:lang when lang is present.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule html-xml-lang-mismatch",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/html-xml-lang-mismatch"
+            },
+            {
+              "label": "W3C ACT rule: HTML page lang and xml:lang attributes have matching values (deprecated)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/5b7ae0/"
+            }
           ]
         },
         "displayName": "<html> element has an [xml:lang] attribute with the same base language as the [lang] attribute",
@@ -2023,6 +2387,17 @@
               "name": "Non-text Content",
               "id": "non-text-content"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule image-alt",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/image-alt"
+            },
+            {
+              "label": "W3C ACT rule: Image has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/23a2a8/"
+            }
           ]
         },
         "displayName": "Image elements have [alt] attributes",
@@ -2061,6 +2436,38 @@
       },
       {
         "key": "image-redundant-alt",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "1.1.1",
+              "name": "Non-text Content",
+              "id": "non-text-content"
+            }
+          ],
+          "basis": "tools",
+          "note": "IBM Equal Access and HTML_CodeSniffer report repeated alt text under 1.1.1. The image still has a text alternative, and no W3C failure covers repetition.",
+          "evidence": [
+            {
+              "label": "IBM Equal Access: img_alt_redundant (1.1.1 violation)",
+              "url": "https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_redundant.ts"
+            },
+            {
+              "label": "HTML_CodeSniffer: 1.1.1 sniff (error H2.EG5)",
+              "url": "https://github.com/squizlabs/HTML_CodeSniffer/blob/master/Standards/WCAG2AAA/Sniffs/Principle1/Guideline1_1/1_1_1.js"
+            },
+            {
+              "label": "WAVE: redundant alternative text (alert)",
+              "url": "https://wave.webaim.org/api/docs?format=html"
+            },
+            {
+              "label": "W3C technique H2",
+              "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H2"
+            }
+          ]
+        },
         "displayName": "Image elements do not have [alt] attributes that are redundant text",
         "tag": "image-redundant-alt",
         "description": "Image alt text does not duplicate the surrounding visible text.",
@@ -2101,6 +2508,17 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule input-button-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/input-button-name"
+            },
+            {
+              "label": "W3C ACT rule: Button has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/"
             }
           ]
         },
@@ -2150,6 +2568,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule input-image-alt",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/input-image-alt"
+            },
+            {
+              "label": "W3C ACT rule: Image button has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/59796f/"
+            }
           ]
         },
         "displayName": "<input type=\"image\"> elements have [alt] text",
@@ -2192,6 +2621,17 @@
               "num": "4.1.2",
               "name": "Name, Role, Value",
               "id": "name-role-value"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule label",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/label"
+            },
+            {
+              "label": "W3C ACT rule: Form field has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/e086e5/"
             }
           ]
         },
@@ -2239,6 +2679,13 @@
               "num": "1.4.1",
               "name": "Use of Color",
               "id": "use-of-color"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule link-in-text-block",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block"
             }
           ]
         },
@@ -2288,6 +2735,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule link-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/link-name"
+            },
+            {
+              "label": "W3C ACT rule: Link has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/c487ae/"
+            }
           ]
         },
         "displayName": "Links have a discernible name",
@@ -2335,6 +2793,13 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule list",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/list"
+            }
           ]
         },
         "displayName": "Lists contain only <li> elements and script supporting elements (<script> and <template>)",
@@ -2377,6 +2842,13 @@
               "num": "1.3.1",
               "name": "Info and Relationships",
               "id": "info-and-relationships"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule listitem",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/listitem"
             }
           ]
         },
@@ -2421,6 +2893,17 @@
               "name": "Timing Adjustable",
               "id": "timing-adjustable"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule meta-refresh",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/meta-refresh"
+            },
+            {
+              "label": "W3C ACT rule: Meta element has no refresh delay",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/bc659a/"
+            }
           ]
         },
         "displayName": "The document does not use <meta http-equiv=\"refresh\">",
@@ -2463,6 +2946,17 @@
               "num": "1.4.4",
               "name": "Resize Text",
               "id": "resize-text"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule meta-viewport",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport"
+            },
+            {
+              "label": "W3C ACT rule: Meta viewport allows for zoom",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/b4f0c3/"
             }
           ]
         },
@@ -2507,6 +3001,17 @@
               "name": "Non-text Content",
               "id": "non-text-content"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule object-alt",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/object-alt"
+            },
+            {
+              "label": "W3C ACT rule: Object element rendering non-text content has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/8fc3b6/"
+            }
           ]
         },
         "displayName": "<object> elements have alternate text",
@@ -2550,6 +3055,17 @@
               "name": "Name, Role, Value",
               "id": "name-role-value"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule select-name",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/select-name"
+            },
+            {
+              "label": "W3C ACT rule: Form field has non-empty accessible name",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/e086e5/"
+            }
           ]
         },
         "displayName": "Select elements have associated label elements",
@@ -2584,6 +3100,38 @@
       },
       {
         "key": "skip-link",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "2.4.1",
+              "name": "Bypass Blocks",
+              "id": "bypass-blocks"
+            }
+          ],
+          "basis": "tools",
+          "note": "A broken skip link fails 2.4.1 only when the page has no other way to bypass repeated content.",
+          "evidence": [
+            {
+              "label": "Section 508 ICT Testing Baseline, test 4.A",
+              "url": "https://ictbaseline.access-board.gov/allwebbaselines.html"
+            },
+            {
+              "label": "WAVE: broken skip link (error)",
+              "url": "https://wave.webaim.org/api/docs?format=html"
+            },
+            {
+              "label": "HTML_CodeSniffer: 2.4.1 sniff (error)",
+              "url": "https://github.com/squizlabs/HTML_CodeSniffer/blob/master/Standards/WCAG2AAA/Sniffs/Principle2/Guideline2_4/2_4_1.js"
+            },
+            {
+              "label": "W3C technique G1",
+              "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G1"
+            }
+          ]
+        },
         "displayName": "Skip links are focusable",
         "tag": "skip-link",
         "description": "Skip links are visible and reachable by keyboard so users can bypass navigation.",
@@ -2693,6 +3241,13 @@
               "name": "Target Size (Minimum)",
               "id": "target-size-minimum"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule target-size",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/target-size"
+            }
           ]
         },
         "displayName": "Touch targets have sufficient size and spacing",
@@ -2735,6 +3290,17 @@
               "num": "1.3.1",
               "name": "Info and Relationships",
               "id": "info-and-relationships"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule td-headers-attr",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/td-headers-attr"
+            },
+            {
+              "label": "W3C ACT rule: Headers attribute specified on a cell refers to cells in the same table element",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/a25f45/"
             }
           ]
         },
@@ -2779,6 +3345,17 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule th-has-data-cells",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/th-has-data-cells"
+            },
+            {
+              "label": "W3C ACT rule: Table header cell has assigned cells (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/d0f69e/"
+            }
           ]
         },
         "displayName": "<th> elements and elements with [role=\"columnheader\"/\"rowheader\"] have data cells they describe",
@@ -2821,6 +3398,17 @@
               "num": "3.1.2",
               "name": "Language of Parts",
               "id": "language-of-parts"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule valid-lang",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/valid-lang"
+            },
+            {
+              "label": "W3C ACT rule: Element with lang attribute has valid language tag",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/de46e4/"
             }
           ]
         },
@@ -2865,6 +3453,17 @@
               "name": "Captions (Prerecorded)",
               "id": "captions-prerecorded"
             }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule video-caption",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/video-caption"
+            },
+            {
+              "label": "W3C ACT rule: Video element auditory content has accessible alternative (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/eac66b/"
+            }
           ]
         },
         "displayName": "<video> elements contain a <track> element with [kind=\"captions\"]",
@@ -2899,6 +3498,38 @@
       },
       {
         "key": "empty-heading",
+        "wcag": {
+          "level": "A",
+          "version": "2.0",
+          "related": true,
+          "criteria": [
+            {
+              "num": "1.3.1",
+              "name": "Info and Relationships",
+              "id": "info-and-relationships"
+            }
+          ],
+          "basis": "tools",
+          "note": "Siteimprove, WAVE and HTML_CodeSniffer report an empty heading under 1.3.1. The W3C test rule maps it to an ARIA requirement only, because screen readers usually skip empty headings.",
+          "evidence": [
+            {
+              "label": "Siteimprove Alfa rule SIA-R64",
+              "url": "https://alfa.siteimprove.com/rules/sia-r64"
+            },
+            {
+              "label": "WAVE: empty heading (error)",
+              "url": "https://wave.webaim.org/api/docs?format=html"
+            },
+            {
+              "label": "HTML_CodeSniffer: 1.3.1 sniff (error H42.2)",
+              "url": "https://github.com/squizlabs/HTML_CodeSniffer/blob/master/Standards/WCAG2AAA/Sniffs/Principle1/Guideline1_3/1_3_1.js"
+            },
+            {
+              "label": "W3C ACT rule: Heading has non-empty accessible name (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/ffd0e9/"
+            }
+          ]
+        },
         "displayName": "All heading elements contain content",
         "tag": "empty-heading",
         "description": "Headings have visible, descriptive text so screen readers can announce them.",
@@ -2939,6 +3570,17 @@
               "num": "2.4.9",
               "name": "Link Purpose (Link Only)",
               "id": "link-purpose-link-only"
+            }
+          ],
+          "basis": "axe",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule identical-links-same-purpose",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/identical-links-same-purpose"
+            },
+            {
+              "label": "W3C ACT rule: Links with identical accessible names have equivalent purpose (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/b20e66/"
             }
           ]
         },
@@ -3015,6 +3657,18 @@
               "name": "Label in Name",
               "id": "label-in-name"
             }
+          ],
+          "basis": "axe",
+          "note": "axe-core marked this check as experimental until version 4.14. The level is not affected.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule label-content-name-mismatch",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/label-content-name-mismatch"
+            },
+            {
+              "label": "W3C ACT rule: Visible label is part of accessible name (proposed)",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/2ee8b8/"
+            }
           ]
         },
         "displayName": "Elements with visible text labels have matching accessible names",
@@ -3058,6 +3712,14 @@
               "name": "Info and Relationships",
               "id": "info-and-relationships"
             }
+          ],
+          "basis": "axe",
+          "note": "axe-core marks this check as experimental, so its results are less reliable. The level is not affected.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule table-fake-caption",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/table-fake-caption"
+            }
           ]
         },
         "displayName": "Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption",
@@ -3100,6 +3762,14 @@
               "num": "1.3.1",
               "name": "Info and Relationships",
               "id": "info-and-relationships"
+            }
+          ],
+          "basis": "axe",
+          "note": "axe-core marks this check as experimental, so its results are less reliable. The level is not affected.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule td-has-header",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/td-has-header"
             }
           ]
         },
@@ -3280,6 +3950,22 @@
               "num": "2.4.2",
               "name": "Page Titled",
               "id": "page-titled"
+            }
+          ],
+          "basis": "axe",
+          "note": "This is the same check as document-title: it tests that a title exists. A title that does not describe the page also fails 2.4.2, which a tool cannot judge.",
+          "evidence": [
+            {
+              "label": "Deque: axe-core rule document-title",
+              "url": "https://dequeuniversity.com/rules/axe/4.10/document-title"
+            },
+            {
+              "label": "W3C ACT rule: HTML page has non-empty title",
+              "url": "https://www.w3.org/WAI/standards-guidelines/act/rules/2779a5/"
+            },
+            {
+              "label": "W3C failure F25",
+              "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F25"
             }
           ]
         },
@@ -4133,6 +4819,14 @@
               "name": "Accessible Authentication (Minimum)",
               "id": "accessible-authentication-minimum"
             }
+          ],
+          "basis": "wcag-text",
+          "note": "3.3.8 covers login steps only. This check tests every input on the page.",
+          "evidence": [
+            {
+              "label": "Understanding 3.3.8 Accessible Authentication (Minimum)",
+              "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum"
+            }
           ]
         },
         "scorekey": "paste-preventing-inputs",
@@ -4278,6 +4972,14 @@
               "num": "3.1.5",
               "name": "Reading Level",
               "id": "reading-level"
+            }
+          ],
+          "basis": "wcag-text",
+          "note": "Our pass mark is a lower grade than the ninth-grade ceiling in 3.1.5, and a page with a simpler alternative version meets 3.1.5 without changing its text.",
+          "evidence": [
+            {
+              "label": "Understanding 3.1.5 Reading Level",
+              "url": "https://www.w3.org/WAI/WCAG22/Understanding/reading-level"
             }
           ]
         },
