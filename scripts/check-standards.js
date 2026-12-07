@@ -8,7 +8,8 @@
 //   5. every attribute's scorekey equals its key (the auditor and my.scangov.com
 //      syncs refuse the file otherwise), and no attribute key is also a topic key
 //      (standards.scangov.org builds /<topic>/ and /<attribute>/ at the same level)
-//   6. an attribute's optional wcag field has a level of A, AA or AAA, a version,
+//   6. an attribute's optional wcag field has a basis, at least one evidence
+//      link and, when related, a note; and a level of A, AA or AAA, a version,
 //      and at least one criterion with num, name and id (written by
 //      scripts/apply-wcag-levels.js)
 // Exits non-zero with every violation listed.
@@ -38,6 +39,14 @@ for (const topic of topics) {
       if (!Array.isArray(w.criteria) || !w.criteria.length) problems.push(`${topic}/${attr.key}: wcag.criteria must list at least one criterion`)
       for (const c of w.criteria || []) {
         if (!/^\d\.\d\.\d+$/.test(c.num || '') || !c.name || !c.id) problems.push(`${topic}/${attr.key}: wcag criterion ${JSON.stringify(c)} needs num, name and id`)
+      }
+      if (!['axe', 'wcag-text', 'tools'].includes(w.basis)) problems.push(`${topic}/${attr.key}: wcag.basis "${w.basis}" must be axe, wcag-text or tools`)
+      if (Boolean(w.related) === (w.basis === 'axe')) problems.push(`${topic}/${attr.key}: wcag.related must be set exactly when wcag.basis is not axe`)
+      if (w.related && !w.note) problems.push(`${topic}/${attr.key}: a related wcag mapping needs a note saying why the link is loose`)
+      if (w.note !== undefined && (typeof w.note !== 'string' || !w.note.trim())) problems.push(`${topic}/${attr.key}: wcag.note must be a non-empty string`)
+      if (!Array.isArray(w.evidence) || !w.evidence.length) problems.push(`${topic}/${attr.key}: wcag.evidence must list at least one source`)
+      for (const e of w.evidence || []) {
+        if (!e.label || !/^https:\/\//.test(e.url || '')) problems.push(`${topic}/${attr.key}: wcag evidence ${JSON.stringify(e)} needs a label and an https url`)
       }
     }
   }
