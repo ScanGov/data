@@ -4986,10 +4986,10 @@
         "scorekey": "reading-level",
         "displayName": "Reading level",
         "tag": "",
-        "description": "Page text reads at or below a 7th grade level so most users can understand it.",
+        "description": "Page text reads at or below an 8th grade level so most users can understand it.",
         "why": "Improves communication by helping readers quickly understand messages without confusion or frustration.",
         "risk": "Users struggle to understand your content.",
-        "error": "Automated Readability Index score is above 8 (higher than 7th grade reading level).",
+        "error": "Automated Readability Index score is above 8 (higher than 8th grade reading level).",
         "impact": 10,
         "guidance": [
           {
