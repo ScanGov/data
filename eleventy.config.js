@@ -9,9 +9,12 @@ import fontAwesomePlugin from '@11ty/font-awesome'
 import { PurgeCSS } from 'purgecss'
 import * as fs from 'fs'
 import * as path from 'path'
+import plainLanguage from './_config/plain-language.js'
 
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function (eleventyConfig) {
+  // {% abbr %} and {% term %} shortcodes (WCAG 3.1.3, 3.1.4)
+  eleventyConfig.addPlugin(plainLanguage)
 
   eleventyConfig.addPlugin(fontAwesomePlugin)
   eleventyConfig.addPlugin(pluginSyntaxHighlight, { preAttributes: { tabindex: 0 } })
