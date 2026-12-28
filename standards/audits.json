@@ -595,7 +595,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Each ARIA <code>role</code> supports a specific subset of <code>aria-*</code> attributes. Mismatching these invalidates the <code>aria-*</code> attributes. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr\" target=\"_blank\">Learn how to match ARIA attributes to their roles</a>.</p>"
+            "content": "<p>Each ARIA <code>role</code> supports a specific subset of <code>aria-*</code> attributes. Mismatching these invalidates the <code>aria-*</code> attributes. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr\">Learn how to match ARIA attributes to their roles</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -697,7 +697,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When an element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-command-name\" target=\"_blank\">Learn how to make command elements more accessible</a>.</p>"
+            "content": "<p>When an element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-command-name\">Learn how to make command elements more accessible</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -895,7 +895,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>ARIA dialog elements without accessible names may prevent screen readers users from discerning the purpose of these elements. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-dialog-name\" target=\"_blank\">Learn how to make ARIA dialog elements more accessible</a>.</p>"
+            "content": "<p>ARIA dialog elements without accessible names may prevent screen readers users from discerning the purpose of these elements. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-dialog-name\">Learn how to make ARIA dialog elements more accessible</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -962,7 +962,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Assistive technologies, like screen readers, work inconsistently when <code>aria-hidden=\"true\"</code> is set on the document <code>&lt;body&gt;</code>. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-hidden-body\" target=\"_blank\">Learn how <code>aria-hidden</code> affects the document body</a>.</p>"
+            "content": "<p>Assistive technologies, like screen readers, work inconsistently when <code>aria-hidden=\"true\"</code> is set on the document <code>&lt;body&gt;</code>. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-hidden-body\">Learn how <code>aria-hidden</code> affects the document body</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -1028,7 +1028,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Focusable descendents within an <code>[aria-hidden=\"true\"]</code> element prevent those interactive elements from being available to users of assistive technologies like screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-hidden-focus\" target=\"_blank\">Learn how <code>aria-hidden</code> affects focusable elements</a>.</p>"
+            "content": "<p>Focusable descendents within an <code>[aria-hidden=\"true\"]</code> element prevent those interactive elements from being available to users of assistive technologies like screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-hidden-focus\">Learn how <code>aria-hidden</code> affects focusable elements</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -1156,7 +1156,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When a meter element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-meter-name\" target=\"_blank\">Learn how to name <code>meter</code> elements</a>.</p>"
+            "content": "<p>When a meter element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-meter-name\">Learn how to name <code>meter</code> elements</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -1218,7 +1218,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When a <code>progressbar</code> element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-progressbar-name\" target=\"_blank\">Learn how to label <code>progressbar</code> elements</a>.</p>"
+            "content": "<p>When a <code>progressbar</code> element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-progressbar-name\">Learn how to label <code>progressbar</code> elements</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -1715,7 +1715,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When a tooltip element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-tooltip-name\" target=\"_blank\">Learn how to name <code>tooltip</code> elements</a>.</p>"
+            "content": "<p>When a tooltip element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/aria-tooltip-name\">Learn how to name <code>tooltip</code> elements</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -1979,7 +1979,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/button-name\" target=\"_blank\">Learn how to make buttons more accessible</a>.</p>"
+            "content": "<p>When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. <a href=\"https://dequeuniversity.com/rules/axe/4.10/button-name\">Learn how to make buttons more accessible</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2103,7 +2103,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Low-contrast text is difficult or impossible for many users to read. <a href=\"https://dequeuniversity.com/rules/axe/4.10/color-contrast\" target=\"_blank\">Learn how to provide sufficient color contrast</a>.</p>"
+            "content": "<p>Low-contrast text is difficult or impossible for many users to read. <a href=\"https://dequeuniversity.com/rules/axe/4.10/color-contrast\">Learn how to provide sufficient color contrast</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2161,7 +2161,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When definition lists are not properly marked up, screen readers may produce confusing or inaccurate output. <a href=\"https://dequeuniversity.com/rules/axe/4.10/definition-list\" target=\"_blank\">Learn how to structure definition lists correctly</a>.</p>"
+            "content": "<p>When definition lists are not properly marked up, screen readers may produce confusing or inaccurate output. <a href=\"https://dequeuniversity.com/rules/axe/4.10/definition-list\">Learn how to structure definition lists correctly</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2219,7 +2219,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Definition list items (<code>&lt;dt&gt;</code> and <code>&lt;dd&gt;</code>) must be wrapped in a parent <code>&lt;dl&gt;</code> element to ensure that screen readers can properly announce them. <a href=\"https://dequeuniversity.com/rules/axe/4.10/dlitem\" target=\"_blank\">Learn how to structure definition lists correctly</a>.</p>"
+            "content": "<p>Definition list items (<code>&lt;dt&gt;</code> and <code>&lt;dd&gt;</code>) must be wrapped in a parent <code>&lt;dl&gt;</code> element to ensure that screen readers can properly announce them. <a href=\"https://dequeuniversity.com/rules/axe/4.10/dlitem\">Learn how to structure definition lists correctly</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2352,7 +2352,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>The value of an ARIA ID must be unique to prevent other instances from being overlooked by assistive technologies. <a href=\"https://dequeuniversity.com/rules/axe/4.10/duplicate-id-aria\" target=\"_blank\">Learn how to fix duplicate ARIA IDs</a>.</p>"
+            "content": "<p>The value of an ARIA ID must be unique to prevent other instances from being overlooked by assistive technologies. <a href=\"https://dequeuniversity.com/rules/axe/4.10/duplicate-id-aria\">Learn how to fix duplicate ARIA IDs</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2410,7 +2410,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Form fields with multiple labels can be confusingly announced by assistive technologies like screen readers which use either the first, the last, or all of the labels. <a href=\"https://dequeuniversity.com/rules/axe/4.10/form-field-multiple-labels\" target=\"_blank\">Learn how to use form labels</a>.</p>"
+            "content": "<p>Form fields with multiple labels can be confusingly announced by assistive technologies like screen readers which use either the first, the last, or all of the labels. <a href=\"https://dequeuniversity.com/rules/axe/4.10/form-field-multiple-labels\">Learn how to use form labels</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2632,7 +2632,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Specifying a valid <a href=\"https://www.w3.org/International/questions/qa-choosing-language-tags#question\" target=\"_blank\">BCP 47 language</a> helps screen readers announce text properly. <a href=\"https://dequeuniversity.com/rules/axe/4.10/html-lang-valid\" target=\"_blank\">Learn how to use the <code>lang</code> attribute</a>.</p>"
+            "content": "<p>Specifying a valid <a href=\"https://www.w3.org/International/questions/qa-choosing-language-tags#question\">BCP 47 language</a> helps screen readers announce text properly. <a href=\"https://dequeuniversity.com/rules/axe/4.10/html-lang-valid\">Learn how to use the <code>lang</code> attribute</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -2954,7 +2954,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>When an image is being used as an <code>&lt;input&gt;</code> button, providing alternative text can help screen reader users understand the purpose of the button. <a href=\"https://dequeuniversity.com/rules/axe/4.10/input-image-alt\" target=\"_blank\">Learn about input image alt text</a>.</p>"
+            "content": "<p>When an image is being used as an <code>&lt;input&gt;</code> button, providing alternative text can help screen reader users understand the purpose of the button. <a href=\"https://dequeuniversity.com/rules/axe/4.10/input-image-alt\">Learn about input image alt text</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -3078,7 +3078,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Low-contrast text is difficult or impossible for many users to read. Link text that is discernible improves the experience for users with low vision. <a href=\"https://dequeuniversity.com/rules/axe/4.10/link-in-text-block\" target=\"_blank\">Learn how to make links distinguishable</a>.</p>"
+            "content": "<p>Low-contrast text is difficult or impossible for many users to read. Link text that is discernible improves the experience for users with low vision. <a href=\"https://dequeuniversity.com/rules/axe/4.10/link-in-text-block\">Learn how to make links distinguishable</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -3145,7 +3145,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. <a href=\"https://dequeuniversity.com/rules/axe/4.10/link-name\" target=\"_blank\">Learn how to make links accessible</a>.</p>"
+            "content": "<p>Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. <a href=\"https://dequeuniversity.com/rules/axe/4.10/link-name\">Learn how to make links accessible</a>.</p>"
           },
           "code": {
             "title": "Code",
@@ -3881,7 +3881,7 @@
         "sections": {
           "about": {
             "title": "About",
-            "content": "<p>Specifying a valid <a href=\"https://www.w3.org/International/questions/qa-choosing-language-tags#question\" target=\"_blank\">BCP 47 language</a> on elements helps ensure that text is pronounced correctly by a screen reader. <a href=\"https://dequeuniversity.com/rules/axe/4.10/valid-lang\" target=\"_blank\">Learn how to use the <code>lang</code> attribute</a>.</p>"
+            "content": "<p>Specifying a valid <a href=\"https://www.w3.org/International/questions/qa-choosing-language-tags#question\">BCP 47 language</a> on elements helps ensure that text is pronounced correctly by a screen reader. <a href=\"https://dequeuniversity.com/rules/axe/4.10/valid-lang\">Learn how to use the <code>lang</code> attribute</a>.</p>"
           },
           "code": {
             "title": "Code",
