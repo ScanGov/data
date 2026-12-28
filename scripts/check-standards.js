@@ -12,6 +12,10 @@
 //      link and, when related, a note; and a level of A, AA or AAA, a version,
 //      and at least one criterion with num, name and id (written by
 //      scripts/apply-wcag-levels.js)
+//   7. an attribute's optional shortName is plain text of 40 characters or
+//      fewer, with no < > [ ], differs from its displayName, and is unique
+//      within its topic (against other shortNames and displayNames shown in
+//      its place)
 // Exits non-zero with every violation listed.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -49,6 +53,24 @@ for (const topic of topics) {
         if (!e.label || !/^https:\/\//.test(e.url || '')) problems.push(`${topic}/${attr.key}: wcag evidence ${JSON.stringify(e)} needs a label and an https url`)
       }
     }
+  }
+}
+
+for (const topic of topics) {
+  const seen = new Map()
+  for (const attr of audits[topic].attributes || []) {
+    if (attr.shortName !== undefined) {
+      const s = attr.shortName
+      if (typeof s !== 'string' || !s.trim() || s !== s.trim()) problems.push(`${topic}/${attr.key}: shortName must be a non-empty string with no leading or trailing spaces`)
+      else {
+        if (s.length > 40) problems.push(`${topic}/${attr.key}: shortName "${s}" is ${s.length} characters; keep it to 40 or fewer`)
+        if (/[<>[\]]/.test(s)) problems.push(`${topic}/${attr.key}: shortName "${s}" must not contain < > [ or ]`)
+        if (s === attr.displayName) problems.push(`${topic}/${attr.key}: shortName equals displayName; leave it out`)
+      }
+    }
+    const shown = String(attr.shortName || attr.displayName || '').toLowerCase()
+    if (seen.has(shown)) problems.push(`${topic}/${attr.key}: name "${attr.shortName || attr.displayName}" is also used by ${seen.get(shown)}`)
+    else seen.set(shown, attr.key)
   }
 }
 
