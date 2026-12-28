@@ -24,6 +24,15 @@ export default async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ './public/': '/' })
   eleventyConfig.addPassthroughCopy('CNAME')
 
+  // Code blocks can scroll sideways, so each <pre> takes keyboard focus to
+  // let keyboard users scroll it (WCAG 2.1.1).
+  eleventyConfig.addTransform('focusable-pre', function (content) {
+    if ((this.page.outputPath || '').endsWith('.html')) {
+      return content.replace(/<pre(?=[\s>])(?![^>]*\btabindex=)/g, '<pre tabindex="0"')
+    }
+    return content
+  })
+
   // Passthrough: data files — preserve all existing URLs
   const dataFiles = [
     'accessibility.json',
