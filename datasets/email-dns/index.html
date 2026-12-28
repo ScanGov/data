@@ -105,7 +105,7 @@
 </head>
 
 <body class="layouts/dataset">
-    <a class="visually-hidden visually-hidden-focusable skip-link" href="#main-content">
+    <a class="visually-hidden-focusable skip-link" href="#main-content">
         Skip to main content
     </a>
 
@@ -254,7 +254,7 @@
             <svg class="fa-regular fa-clipboard" aria-hidden="true"><use href="#far-fa-clipboard" xlink:href="#far-fa-clipboard"></use></svg>
           </button>
           
-          <pre class="border rounded p-3 small dataset-preview dataset-preview--code"><code id="code-1" class="language-json"></code></pre>
+          <pre tabindex="0" class="border rounded p-3 small dataset-preview dataset-preview--code"><code id="code-1" class="language-json"></code></pre>
           
           <noscript><p class="text-body-secondary small mt-2 mb-0">JavaScript is required to load the data preview. <a href="/experimental/emaildns.json" download="experimental/emaildns.json">Download the file</a> to view it locally.</p></noscript>
           <p class="text-body-secondary small mt-1 mb-0" id="truncate-note-1" style="display:none;">
@@ -310,7 +310,7 @@
       <button class="btn btn-sm btn-outline-primary position-absolute top-0 end-0 m-2" id="cite-copy-btn" aria-label="Copy citation" title="Copy citation">
         <svg class="fa-regular fa-clipboard" aria-hidden="true"><use href="#far-fa-clipboard" xlink:href="#far-fa-clipboard"></use></svg>
       </button>
-      <pre class="border rounded p-3 small" id="citation-text">ScanGov. (2026). Email DNS [Data set]. ScanGov Data. https://data.scangov.org/datasets/email-dns/</pre>
+      <pre tabindex="0" class="border rounded p-3 small" id="citation-text">ScanGov. (2026). Email DNS [Data set]. ScanGov Data. https://data.scangov.org/datasets/email-dns/</pre>
     </div>
 
     <!-- Share -->
@@ -569,7 +569,7 @@
     margin-bottom: 0;
   }
 </style>
-<div id="cta-band" class="cta-band border-top" role="region" aria-label="Get started and schedule a demo">
+<div id="cta-band" class="cta-band border-top is-hidden" role="region" aria-label="Get started and schedule a demo">
   <div class="container d-flex align-items-center justify-content-center gap-2">
     <a href="https://scangov.com/plans/" class="btn btn-primary" aria-label="Get started">
       <svg class="fa-solid fa-crown" aria-hidden="true"><use href="#fas-fa-crown" xlink:href="#fas-fa-crown"></use></svg><span class="d-none d-md-inline">Get started</span></a>
@@ -580,7 +580,9 @@
 <script>
   (function() {
     // Show the band only between the hero and the footer. This script sits above
-    // the footer in the page, so wait until the whole page is parsed.
+    // the footer in the page, so wait until the whole page is parsed. The band
+    // starts hidden, so it never flashes over the page before the first check
+    // or covers links in the meantime (WCAG 2.5.8).
     function watchHeroAndFooter() {
       var band = document.getElementById('cta-band');
       var h1 = document.querySelector('h1');
