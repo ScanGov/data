@@ -56,6 +56,7 @@
       {
         "key": "text-content",
         "displayName": "Content available in document",
+        "shortName": "Content without JavaScript",
         "tag": "text-content",
         "description": "The page's main content loads without requiring JavaScript.",
         "why": "Ensures search engines can read and index the content within a document, making it discoverable and improving visibility online.",
@@ -84,6 +85,7 @@
       {
         "key": "schema-government-organization",
         "displayName": "GovernmentOrganization Schema.org type",
+        "shortName": "Government schema",
         "tag": "schema-government-organization",
         "description": "Homepage is marked up as an official government organization.",
         "why": "Identifies websites as official government agencies for AI systems and search engines to recognize automatically.",
@@ -445,6 +447,7 @@
         "key": "hreflang",
         "scorekey": "hreflang",
         "displayName": "hreflang",
+        "shortName": "Language versions",
         "tag": "hreflang",
         "description": "Pages declare their language and region for international users.",
         "why": "Indicates page language and region, helping users see the right version and improving search results in different countries.",
@@ -508,6 +511,7 @@
       {
         "key": "accesskeys",
         "displayName": "[accesskey] values are unique",
+        "shortName": "Unique access keys",
         "tag": "accesskeys",
         "description": "Each access key shortcut is unique so keyboard navigation works correctly.",
         "why": "Allows keyboard-only users and screen reader users to efficiently move through and interact with page content.",
@@ -563,6 +567,7 @@
           ]
         },
         "displayName": "[aria-*] attributes match their roles",
+        "shortName": "Allowed ARIA attributes",
         "tag": "aria-allowed-attr",
         "description": "Accessibility attributes are only used where they are supported.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -607,6 +612,7 @@
       {
         "key": "aria-allowed-role",
         "displayName": "Uses ARIA roles only on compatible elements",
+        "shortName": "Allowed ARIA roles",
         "tag": "aria-allowed-role",
         "description": "Accessibility roles are only applied to elements that support them.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -665,6 +671,7 @@
           ]
         },
         "displayName": "button, link, and menuitem elements have accessible names",
+        "shortName": "Button, link and menu names",
         "tag": "aria-command-name",
         "description": "Buttons, links, and menu items have labels that screen readers can announce.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -732,6 +739,7 @@
           ]
         },
         "displayName": "ARIA attributes are used as specified for the element's role",
+        "shortName": "ARIA attributes fit the role",
         "tag": "aria-conditional-attr",
         "description": "Accessibility attributes are only used when the element's role allows them.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -799,6 +807,7 @@
           ]
         },
         "displayName": "Deprecated ARIA roles were not used",
+        "shortName": "Current ARIA roles",
         "tag": "aria-deprecated-role",
         "description": "Accessibility roles use current, supported values.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -871,6 +880,7 @@
           ]
         },
         "displayName": "Elements with role=\"dialog\" or role=\"alertdialog\" have accessible names",
+        "shortName": "Dialog names",
         "tag": "aria-dialog-name",
         "description": "Dialog boxes have labels so screen readers can describe their purpose.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -930,6 +940,7 @@
           ]
         },
         "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
+        "shortName": "Page not hidden from screen readers",
         "tag": "aria-hidden-body",
         "description": "The page body is not hidden from screen readers.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -996,6 +1007,7 @@
           ]
         },
         "displayName": "[aria-hidden=\"true\"] elements do not contain focusable descendents",
+        "shortName": "Hidden content not focusable",
         "tag": "aria-hidden-focus",
         "description": "Interactive elements are not hidden from screen reader users.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1062,6 +1074,7 @@
           ]
         },
         "displayName": "ARIA input fields have accessible names",
+        "shortName": "Input field names",
         "tag": "aria-input-field-name",
         "description": "Form input fields have labels that screen readers can announce.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1124,6 +1137,7 @@
           ]
         },
         "displayName": "ARIA meter elements have accessible names",
+        "shortName": "Meter names",
         "tag": "aria-meter-name",
         "description": "Meter elements have labels so screen readers can announce their value.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1186,6 +1200,7 @@
           ]
         },
         "displayName": "ARIA progressbar elements have accessible names",
+        "shortName": "Progress bar names",
         "tag": "aria-progressbar-name",
         "description": "Progress bars have labels so screen readers can describe their status.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1253,6 +1268,7 @@
           ]
         },
         "displayName": "Elements use only permitted ARIA attributes",
+        "shortName": "No prohibited ARIA attributes",
         "tag": "aria-prohibited-attr",
         "description": "Accessibility attributes are not used where they are prohibited.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1320,6 +1336,7 @@
           ]
         },
         "displayName": "[role]s have all required [aria-*] attributes",
+        "shortName": "Required ARIA attributes",
         "tag": "aria-required-attr",
         "description": "Accessibility roles include all required attributes so screen readers can describe the element.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1390,6 +1407,7 @@
           ]
         },
         "displayName": "Elements with an ARIA [role] that require children to contain a specific [role] have all required children",
+        "shortName": "Required child roles",
         "tag": "aria-required-children",
         "description": "Interactive groups contain all the child elements they need to work correctly.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1456,6 +1474,7 @@
           ]
         },
         "displayName": "[role]s are contained by their required parent element",
+        "shortName": "Required parent roles",
         "tag": "aria-required-parent",
         "description": "Interactive elements are nested inside the correct parent container.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1523,6 +1542,7 @@
           ]
         },
         "displayName": "[role] values are valid",
+        "shortName": "Valid ARIA roles",
         "tag": "aria-roles",
         "description": "Accessibility roles use valid, recognized values.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1567,6 +1587,7 @@
       {
         "key": "aria-text",
         "displayName": "Elements with the role=text attribute do not have focusable descendents",
+        "shortName": "Text roles not focusable",
         "tag": "aria-text",
         "description": "Text groupings do not hide interactive elements from screen readers.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1621,6 +1642,7 @@
           ]
         },
         "displayName": "ARIA toggle fields have accessible names",
+        "shortName": "Toggle names",
         "tag": "aria-toggle-field-name",
         "description": "Toggle controls have labels that screen readers can announce.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1683,6 +1705,7 @@
           ]
         },
         "displayName": "ARIA tooltip elements have accessible names",
+        "shortName": "Tooltip names",
         "tag": "aria-tooltip-name",
         "description": "Tooltips have labels so screen readers can describe their content.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1755,6 +1778,7 @@
           ]
         },
         "displayName": "ARIA treeitem elements have accessible names",
+        "shortName": "Tree item names",
         "tag": "aria-treeitem-name",
         "description": "Tree navigation items have labels that screen readers can announce.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1814,6 +1838,7 @@
           ]
         },
         "displayName": "[aria-*] attributes have valid values",
+        "shortName": "Valid ARIA values",
         "tag": "aria-valid-attr-value",
         "description": "Accessibility attributes use valid values so screen readers can interpret them.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1881,6 +1906,7 @@
           ]
         },
         "displayName": "[aria-*] attributes are valid and not misspelled",
+        "shortName": "Valid ARIA attribute names",
         "tag": "aria-valid-attr",
         "description": "Accessibility attributes use valid, recognized names.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -1951,6 +1977,7 @@
           ]
         },
         "displayName": "Buttons have an accessible name",
+        "shortName": "Button names",
         "tag": "button-name",
         "description": "Buttons have labels so screen readers can describe their action.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2013,6 +2040,7 @@
           ]
         },
         "displayName": "The page contains a heading, skip link, or landmark region",
+        "shortName": "Skip repeated content",
         "tag": "bypass",
         "description": "The page has a skip link so keyboard users can bypass repeated navigation.",
         "why": "Allows keyboard-only users and screen reader users to efficiently move through and interact with page content.",
@@ -2075,6 +2103,7 @@
           ]
         },
         "displayName": "Background and foreground colors have a sufficient contrast ratio",
+        "shortName": "Color contrast",
         "tag": "color-contrast",
         "description": "Text and background colors meet minimum contrast ratios.",
         "why": "Makes text readable for users with low vision or color blindness by ensuring sufficient visual distinction.",
@@ -2133,6 +2162,7 @@
           ]
         },
         "displayName": "<dl>'s contain only properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+        "shortName": "Definition list structure",
         "tag": "definition-list",
         "description": "Definition lists use correct markup so screen readers can announce them properly.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -2191,6 +2221,7 @@
           ]
         },
         "displayName": "Definition list items are wrapped in <dl> elements",
+        "shortName": "Definition list items",
         "tag": "dlitem",
         "description": "Definition list items are nested inside the correct parent element.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -2253,6 +2284,7 @@
           ]
         },
         "displayName": "Document has a <title> element",
+        "shortName": "Document title",
         "tag": "document-title",
         "description": "The page has a descriptive title visible in browser tabs and search results.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2320,6 +2352,7 @@
           ]
         },
         "displayName": "ARIA IDs are unique",
+        "shortName": "Unique ARIA IDs",
         "tag": "duplicate-id-aria",
         "description": "Each element has a unique ID so screen readers can reference it correctly.",
         "why": "Ensures assistive technologies like screen readers can correctly interpret and announce page elements to users with disabilities.",
@@ -2382,6 +2415,7 @@
           ]
         },
         "displayName": "No form fields have multiple labels",
+        "shortName": "One label per form field",
         "tag": "form-field-multiple-labels",
         "description": "Each form field has only one label so screen readers announce it correctly.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2444,6 +2478,7 @@
           ]
         },
         "displayName": "<frame> or <iframe> elements have a title",
+        "shortName": "Frame titles",
         "tag": "frame-title",
         "description": "Embedded frames have titles so screen readers can describe their content.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2484,6 +2519,7 @@
       {
         "key": "heading-order",
         "displayName": "Heading elements appear in a sequentially-descending order",
+        "shortName": "Heading order",
         "tag": "heading-order",
         "description": "Page headings follow a logical order without skipping levels.",
         "why": "Allows keyboard-only users and screen reader users to efficiently move through and interact with page content.",
@@ -2542,6 +2578,7 @@
           ]
         },
         "displayName": "<html> element has a [lang] attribute",
+        "shortName": "Page language",
         "tag": "html-has-lang",
         "description": "The page declares its language so screen readers use the correct voice.",
         "why": "Helps screen readers pronounce content correctly by identifying the language of the page and its elements.",
@@ -2604,6 +2641,7 @@
           ]
         },
         "displayName": "<html> element has a valid value for its [lang] attribute",
+        "shortName": "Valid page language",
         "tag": "html-lang-valid",
         "description": "The page has a valid language code so screen readers pronounce content correctly.",
         "why": "Helps screen readers pronounce content correctly by identifying the language of the page and its elements.",
@@ -2667,6 +2705,7 @@
           ]
         },
         "displayName": "<html> element has an [xml:lang] attribute with the same base language as the [lang] attribute",
+        "shortName": "Matching language settings",
         "tag": "html-xml-lang-mismatch",
         "description": "The page's language setting is consistent so screen readers pronounce content correctly.",
         "why": "Helps screen readers pronounce content correctly by identifying the language of the page and its elements.",
@@ -2729,6 +2768,7 @@
           ]
         },
         "displayName": "Image elements have [alt] attributes",
+        "shortName": "Image alt text",
         "tag": "image-alt",
         "description": "Images have descriptive alt text or are marked as decorative.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2805,6 +2845,7 @@
           ]
         },
         "displayName": "Image elements do not have [alt] attributes that are redundant text",
+        "shortName": "Alt text not repeated",
         "tag": "image-redundant-alt",
         "description": "Image alt text does not duplicate the surrounding visible text.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2859,6 +2900,7 @@
           ]
         },
         "displayName": "Input buttons have discernible text",
+        "shortName": "Input button names",
         "tag": "input-button-name",
         "description": "Input buttons have labels so screen readers can describe their action.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2926,6 +2968,7 @@
           ]
         },
         "displayName": "<input type=\"image\"> elements have [alt] text",
+        "shortName": "Image button alt text",
         "tag": "input-image-alt",
         "description": "Image buttons have alt text that describes their action.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -2988,6 +3031,7 @@
           ]
         },
         "displayName": "Form elements have associated labels",
+        "shortName": "Form labels",
         "tag": "label",
         "description": "Form fields have labels so screen readers can identify them.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -3050,6 +3094,7 @@
           ]
         },
         "displayName": "Links are distinguishable without relying on color",
+        "shortName": "Links stand out without color",
         "tag": "link-in-text-block",
         "description": "Links in body text are visually distinct from surrounding text, not by color alone.",
         "why": "Makes text readable for users with low vision or color blindness by ensuring sufficient visual distinction.",
@@ -3117,6 +3162,7 @@
           ]
         },
         "displayName": "Links have a discernible name",
+        "shortName": "Link names",
         "tag": "link-name",
         "description": "Links have unique, descriptive text so users know where they go.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -3179,6 +3225,7 @@
           ]
         },
         "displayName": "Lists contain only <li> elements and script supporting elements (<script> and <template>)",
+        "shortName": "List structure",
         "tag": "list",
         "description": "Lists use correct markup so screen readers can announce them properly.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -3237,6 +3284,7 @@
           ]
         },
         "displayName": "List items (<li>) are contained within <ul>, <ol> or <menu> parent elements",
+        "shortName": "List items in lists",
         "tag": "listitem",
         "description": "List items are nested inside a valid parent list element.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -3299,6 +3347,7 @@
           ]
         },
         "displayName": "The document does not use <meta http-equiv=\"refresh\">",
+        "shortName": "No automatic refresh",
         "tag": "meta-refresh",
         "description": "The page does not use automatic refresh or redirect tags.",
         "why": "Follows established patterns that prevent common usability barriers for people with disabilities.",
@@ -3361,6 +3410,7 @@
           ]
         },
         "displayName": "[user-scalable=\"no\"] is not used in the <meta name=\"viewport\"> element and the [maximum-scale] attribute is not less than 5",
+        "shortName": "Zoom allowed",
         "tag": "meta-viewport",
         "description": "The page allows users to zoom in on mobile devices.",
         "why": "Follows established patterns that prevent common usability barriers for people with disabilities.",
@@ -3423,6 +3473,7 @@
           ]
         },
         "displayName": "<object> elements have alternate text",
+        "shortName": "Embedded object alt text",
         "tag": "object-alt",
         "description": "Embedded objects have alt text so screen readers can describe their content.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -3485,6 +3536,7 @@
           ]
         },
         "displayName": "Select elements have associated label elements",
+        "shortName": "Dropdown labels",
         "tag": "select-name",
         "description": "Dropdown menus have labels so screen readers can identify them.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -3557,6 +3609,7 @@
           ]
         },
         "displayName": "Skip links are focusable",
+        "shortName": "Working skip links",
         "tag": "skip-link",
         "description": "Skip links are visible and reachable by keyboard so users can bypass navigation.",
         "why": "Gives screen reader users meaningful descriptions of interactive elements so they can understand and use them.",
@@ -3593,6 +3646,7 @@
       {
         "key": "tabindex",
         "displayName": "No element has a [tabindex] value greater than 0",
+        "shortName": "Natural tab order",
         "tag": "tabindex",
         "description": "The page uses natural keyboard tab order without manual overrides.",
         "why": "Allows keyboard-only users and screen reader users to efficiently move through and interact with page content.",
@@ -3625,6 +3679,7 @@
       {
         "key": "table-duplicate-name",
         "displayName": "Tables have different content in the summary attribute and <caption>",
+        "shortName": "Distinct table caption and summary",
         "tag": "table-duplicate-name",
         "description": "Table captions and summaries have different content.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -3675,6 +3730,7 @@
           ]
         },
         "displayName": "Touch targets have sufficient size and spacing",
+        "shortName": "Touch target size",
         "tag": "target-size",
         "description": "Buttons and interactive elements are large enough to tap easily on touch screens.",
         "why": "Follows established patterns that prevent common usability barriers for people with disabilities.",
@@ -3729,6 +3785,7 @@
           ]
         },
         "displayName": "Cells in a <table> element that use the [headers] attribute refer to table cells within the same table",
+        "shortName": "Table cell headers",
         "tag": "td-headers-attr",
         "description": "Table data cells correctly reference their header cells.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -3791,6 +3848,7 @@
           ]
         },
         "displayName": "<th> elements and elements with [role=\"columnheader\"/\"rowheader\"] have data cells they describe",
+        "shortName": "Table headers have data",
         "tag": "th-has-data-cells",
         "description": "Table headers have associated data cells.",
         "why": "Helps screen readers announce structured content (tables, lists) in a logical order that users can understand.",
@@ -3853,6 +3911,7 @@
           ]
         },
         "displayName": "[lang] attributes have a valid value",
+        "shortName": "Valid language codes",
         "tag": "valid-lang",
         "description": "Language codes on page elements are valid so screen readers pronounce content correctly.",
         "why": "Helps screen readers pronounce content correctly by identifying the language of the page and its elements.",
@@ -3915,6 +3974,7 @@
           ]
         },
         "displayName": "<video> elements contain a <track> element with [kind=\"captions\"]",
+        "shortName": "Video captions",
         "tag": "video-caption",
         "description": "Videos include captions for users who are deaf or hard of hearing.",
         "why": "Provides alternative ways to access media content for users who are deaf or hard of hearing.",
@@ -3987,6 +4047,7 @@
           ]
         },
         "displayName": "All heading elements contain content",
+        "shortName": "No empty headings",
         "tag": "empty-heading",
         "description": "Headings have visible, descriptive text so screen readers can announce them.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4041,6 +4102,7 @@
           ]
         },
         "displayName": "Identical links have the same purpose",
+        "shortName": "Consistent link text",
         "tag": "identical-links-same-purpose",
         "description": "Links to the same destination have consistent text across the page.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4073,6 +4135,7 @@
       {
         "key": "landmark-one-main",
         "displayName": "Document has a main landmark",
+        "shortName": "Main landmark",
         "tag": "landmark-one-main",
         "description": "The page has exactly one main content area so screen readers can navigate to it.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4128,6 +4191,7 @@
           ]
         },
         "displayName": "Elements with visible text labels have matching accessible names",
+        "shortName": "Visible label matches name",
         "tag": "label-content-name-mismatch",
         "description": "A button or link's visible label matches what screen readers announce.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4183,6 +4247,7 @@
           ]
         },
         "displayName": "Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption",
+        "shortName": "Table captions",
         "tag": "table-fake-caption",
         "description": "Tables use the caption element to label their content.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4242,6 +4307,7 @@
           ]
         },
         "displayName": "<td> elements in a large <table> have one or more table headers",
+        "shortName": "Large table headers",
         "tag": "td-has-header",
         "description": "Each cell in a large table is linked to a header so screen readers can navigate it.",
         "why": "Improves the experience for assistive technology users by ensuring content structure is clear and consistent.",
@@ -4529,6 +4595,7 @@
         "key": "viewport",
         "scorekey": "viewport",
         "displayName": "Viewport meta tag",
+        "shortName": "Mobile scaling",
         "featured": true,
         "tag": "<meta name=\"viewport\">",
         "description": "The page scales correctly on mobile devices and tablets.",
@@ -4568,6 +4635,7 @@
         "contextPaths": ["/"],
         "scorekey": "www",
         "displayName": "www resolution",
+        "shortName": "www and non-www",
         "tag": "www",
         "description": "The site works whether users type www or not.",
         "why": "Ensures consistent site display whether users type with or without 'www,' preventing errors and improving overall accessibility.",
@@ -4613,6 +4681,7 @@
         "key": "cls",
         "scorekey": "cls",
         "displayName": "Cumulative Layout Shift (CLS)",
+        "shortName": "Layout stability",
         "featured": true,
         "tag": "CLS",
         "description": "Page content stays in place as the page loads.",
@@ -4647,6 +4716,7 @@
         "key": "fcp",
         "scorekey": "fcp",
         "displayName": "First Contentful Paint (FCP)",
+        "shortName": "First content shown",
         "featured": true,
         "tag": "FCP",
         "description": "The page starts displaying content within 1.8 seconds.",
@@ -4690,6 +4760,7 @@
         "key": "inp",
         "scorekey": "inp",
         "displayName": "Interaction to Next Paint (INP)",
+        "shortName": "Response to input",
         "tag": "INP",
         "description": "The page responds to user interactions in under 0.2 seconds.",
         "why": "A fast response time increases interactivity and user satisfaction, leading to a more engaging experience.",
@@ -4726,6 +4797,7 @@
         "key": "lcp",
         "scorekey": "lcp",
         "displayName": "Largest Contentful Paint (LCP)",
+        "shortName": "Main content shown",
         "tag": "LCP",
         "description": "The page's main content loads within 2.5 seconds.",
         "why": "Measures when the main content fully loads, improving user experience by showing the most important part of a page quickly.",
@@ -4761,6 +4833,7 @@
         "key": "ttfb",
         "scorekey": "ttfb",
         "displayName": "Time to First Byte (TTFB)",
+        "shortName": "Server response time",
         "tag": "TTFB",
         "description": "The server sends the first byte of content within 0.8 seconds.",
         "why": "Measures how quickly a server responds, impacting page load speed and user experience by reducing wait times.",
@@ -5051,6 +5124,7 @@
         "key": "csp",
         "scorekey": "csp",
         "displayName": "Content security policy (CSP)",
+        "shortName": "Content security policy",
         "featured": true,
         "tag": "CSP",
         "description": "The site has a policy that limits what external content can load on its pages.",
@@ -5098,6 +5172,7 @@
         "key": "hsts",
         "scorekey": "hsts",
         "displayName": "HTTP Strict Transport Security (HSTS)",
+        "shortName": "Strict HTTPS",
         "featured": true,
         "tag": "HSTS",
         "description": "The site forces an encrypted HTTPS connection for all users.",
@@ -5192,6 +5267,7 @@
         "scorekey": "xcontenttypeoptions",
         "sitewide": true,
         "displayName": "X-Content-Type-Options",
+        "shortName": "File type protection",
         "tag": "X-Content-Type-Options",
         "description": "The site tells browsers not to guess the type of files it serves.",
         "why": "Stops browsers from guessing file types, helping prevent security risks by enforcing correct content handling.",
@@ -5219,6 +5295,7 @@
         "key": "errors-in-console",
         "scorekey": "errors-in-console",
         "displayName": "Errors in the console",
+        "shortName": "Console errors",
         "tag": "errors-in-console",
         "description": "The page loads without JavaScript or network errors.",
         "why": "Signals problems in website code, helping developers fix issues that could affect how the site works or displays.",
@@ -5250,6 +5327,7 @@
         "key": "clickjacking-mitigation",
         "scorekey": "clickjacking-mitigation",
         "displayName": "Clickjacking mitigation",
+        "shortName": "Clickjacking protection",
         "tag": "clickjacking-mitigation",
         "description": "The site prevents other websites from embedding its pages to trick users into clicking.",
         "why": "Prevents malicious websites from tricking users into clicking hidden elements, enhancing site security and protecting user actions.",
@@ -5307,6 +5385,7 @@
         },
         "scorekey": "paste-preventing-inputs",
         "displayName": "Paste preventing inputs",
+        "shortName": "Pasting allowed",
         "tag": "paste-preventing-inputs",
         "description": "The page lets users paste content into form fields.",
         "why": "Negatively impacts user experience and weakens security by blocking password managers.",
@@ -5335,6 +5414,7 @@
         "contextPaths": ["/"],
         "scorekey": "https",
         "displayName": "Hypertext Transfer Protocol Secure (HTTPS)",
+        "shortName": "HTTPS",
         "featured": true,
         "tag": "HTTPS",
         "description": "The site uses HTTPS to encrypt data between the server and users.",
@@ -5381,6 +5461,7 @@
         "key": "dotgov",
         "scorekey": "dotgov",
         "displayName": "Sponsored top-level domain (sTLD)",
+        "shortName": "Government domain",
         "featured": true,
         "tag": "sTLD",
         "description": "The site uses a government-issued domain (.gov, .edu, or .mil).",
