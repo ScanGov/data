@@ -5,19 +5,16 @@
     <div class="container">
       <div class="row">
         <div class="col-12">
-          <nav aria-label="Breadcrumb" class="breadcrumb-default mb-3">
-            <ol class="breadcrumb small font-monospace">
-              <li class="breadcrumb-item"><a href="/datasets/">Datasets</a></li>
-              <li class="breadcrumb-item active" aria-current="page">{{ dataset.title }}</li>
-            </ol>
-          </nav>
+          {% set breadcrumbParent = [{ url: "/datasets/", title: "Datasets" }] %}
+          {% set breadcrumbCurrent = dataset.title %}
+          {% include "breadcrumb-default.html" %}
           <h1 class="display-5">{{ dataset.title }}</h1>
           <p class="lead fs-5">{{ dataset.description }}</p>
           <ul class="small list-unstyled text-body-secondary font-monospace mt-3 mb-0">
             <li>File: {% for f in dataset.files %}{{ f.name }}{% if not loop.last %}, {% endif %}{% endfor %}</li>
             <li>Type: {% for f in dataset.files %}.{{ f.type }}{% if not loop.last %}, {% endif %}{% endfor %}</li>
             <li>Size: {% if dataset.files | length == 1 %}{{ dataset.files[0].size.display }}{% else %}{% for f in dataset.files %}.{{ f.type }}: {{ f.size.display }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</li>
-            <li>License: <a href="{{ dataset.licenseUrl }}" target="_blank" rel="noopener">{{ dataset.license }}</a></li>
+            <li>License: <a href="{{ dataset.licenseUrl }}">{{ dataset.license }}</a></li>
             <li>Last updated: <time datetime="{{ dataset.updatedTimeISO }}">{{ dataset.updatedTime }}</time></li>
           </ul>
           <div class="mt-3">
