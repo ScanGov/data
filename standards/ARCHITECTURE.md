@@ -114,6 +114,21 @@ An attribute can carry a `wcag` field naming the WCAG success criteria that a fa
 
 The field is written by `scripts/apply-wcag-levels.js`, which holds the mapping and its sources. Change the mapping there and re-run it; do not edit the field by hand.
 
+## Short names
+
+An attribute can carry a `shortName`: a short, plain-language name for tables and lists that end users read. Many `displayName` values are Lighthouse's technical titles (for example "Touch targets have sufficient size and spacing" or "<html> element has a [lang] attribute"); the short name for those is "Touch target size" and "Page language".
+
+```json
+"key": "target-size",
+"displayName": "Touch targets have sufficient size and spacing",
+"shortName": "Touch target size",
+```
+
+- Use `shortName` in tables, lists, filters, dropdowns, scorecards and summaries. Fall back to `displayName` when an attribute has none: `attr.shortName || attr.displayName`.
+- Keep `displayName` where people need the full reference: standards pages (h1, page title, standards tables on standards.scangov.org and my.scangov.com `/docs/standards`), the issue modal, issue exports and schema.org data. A standard's page shows its short name in the content body.
+- URLs, keys and h1s do not change.
+- Leave `shortName` out when the `displayName` is already short and plain (`Crawlable`, `Page title`).
+
 ## Global (sitewide) vs per-page attributes
 
 Most attributes are checked per page and aggregated. Sitewide attributes (`"sitewide": true` in audits.json) are checked once per domain by `augmentsitedata`, stored on the domains table, excluded from per-page scoring by the `globalAttributes` list in `transform.mjs`, and injected at domain level by `scorerecords.mjs`:
@@ -146,3 +161,4 @@ Enforced by `scripts/check-standards.js`:
 4. `displayName` values in cross-references must match the canonical `displayName` in the target file
 5. Every attribute's `scorekey` must equal its `key`, and no attribute key may equal a topic key (standards.scangov.org builds `/<topic>/` and `/<attribute>/` at the same path level)
 6. An attribute's optional `wcag` field must have a `level` (A, AA or AAA), a `version`, at least one criterion with `num`, `name` and `id`, a `basis`, at least one `evidence` link and, when `related`, a `note`
+7. An attribute's optional `shortName` must be a string of 40 characters or fewer with no `<`, `>`, `[` or `]`, must differ from its `displayName`, and the name shown in its place (`shortName`, or `displayName` when there is none) must be unique within its topic
