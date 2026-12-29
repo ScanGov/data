@@ -4861,10 +4861,10 @@
         "displayName": "Hypertext Transfer Protocol Secure (HTTPS)",
         "featured": true,
         "tag": "HTTPS",
-        "description": "The site uses HTTPS to encrypt data between the server and users.",
-        "why": "Secures data by encrypting communication, protecting user privacy and preventing unauthorized access to sensitive information during online interactions.",
-        "risk": "Hackers can see and steal personal information.",
-        "error": "Site is not served over HTTPS.",
+        "description": "The page and all resources it loads use HTTPS to encrypt data in transit.",
+        "why": "Encrypts every request on the page so third parties cannot intercept or alter content, scripts, or user data in transit.",
+        "risk": "Attackers can read or alter unencrypted pages and mixed-content resources.",
+        "error": "Page is not served over HTTPS or loads insecure HTTP resources (mixed content).",
         "impact": 10,
         "guidance": [
           {
@@ -4874,29 +4874,29 @@
         ],
         "userStories": [
           {
-            "title": "As a site visitor, I want the website to use HTTPS so that my data is encrypted and protected from interception or tampering while browsing or submitting information."
+            "title": "As a user, I want every page and every resource it loads to use HTTPS so that my connection is encrypted and free from insecure mixed content."
           }
         ],
         "sections": {
           "guidance": {
             "title": "Guidance",
-            "content": "<p>All government websites must have HTTPS.</p><p>OMB Memorandum M-15-1338 requires agencies to encrypt HTTP traffic that travels\nover the public internet to or from a Federal system, using HTTPS and HTTP Strict Transport\nSecurity (HSTS)</p>"
+            "content": "<p>Every page and every resource it loads (images, scripts, stylesheets, fonts, and frames) must use HTTPS, with HTTP requests redirecting to HTTPS.</p><p>For U.S. federal agencies, Office of Management and Budget (OMB) Memorandum M-15-13 requires encrypting all public web traffic using HTTPS and HTTP Strict Transport Security (HSTS).</p>"
           },
           "about": {
             "title": "About",
-            "content": "<p>Hypertext Transfer Protocol Secure (HTTPS) is the strongest privacy and integrity protection currently available for public web connections. HTTPS ensures users that their privacy is protected when visiting a government website.</p><p>HTTPS is indicated by a lock icon and/or <code class=\"language-plaintext highlighter-rouge\">https://</code> in the browser bar.</p>"
+            "content": "<p>HTTPS encrypts traffic between a browser and your server so third parties cannot read or change what users see and submit.</p><p>This check fails in two situations:</p><ul><li>The page itself is served over plain <code class=\"language-plaintext highlighter-rouge\">http://</code> or does not redirect <code class=\"language-plaintext highlighter-rouge\">http://</code> requests to <code class=\"language-plaintext highlighter-rouge\">https://</code>.</li><li>An <code class=\"language-plaintext highlighter-rouge\">https://</code> page loads any subresource — such as an image, script, stylesheet, font, audio or video file, or iframe — over an insecure <code class=\"language-plaintext highlighter-rouge\">http://</code> URL (mixed content).</li></ul><p>Browsers block or downgrade protection when mixed content is present, so every asset URL on an HTTPS page must also use <code class=\"language-plaintext highlighter-rouge\">https://</code>.</p>"
           },
           "example": {
             "title": "Examples",
-            "content": "<p>Example government websites with HTTPS:</p><ul>\n  <li><a href=\"https://digital.gov\">https://digital.gov</a></li>\n  <li><a href=\"https://whitehouse.gov\">https://whitehouse.gov</a></li>\n</ul>"
+            "content": "<p>Example sites served entirely over HTTPS with no mixed content:</p><ul>\n  <li><a href=\"https://digital.gov\">https://digital.gov</a></li>\n  <li><a href=\"https://whitehouse.gov\">https://whitehouse.gov</a></li>\n</ul>"
           },
           "links": {
             "title": "Links",
-            "content": "<ul>\n  <li><a href=\"https://https.cio.gov/\">The HTTPS-Only Standard</a> (CIO.gov)</li>\n  <li><a href=\"https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf\">M-15-13: Policy to Require Secure Connections across Federal Websites and Web\nServices</a></li>\n</ul>"
+            "content": "<ul>\n  <li><a href=\"https://https.cio.gov/\">The HTTPS-Only Standard</a> (CIO.gov)</li>\n  <li><a href=\"https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf\">M-15-13: Policy to Require Secure Connections across Federal Websites and Web Services</a></li>\n  <li><a href=\"https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content\">Mixed content</a> (MDN Web Docs)</li>\n  <li><a href=\"https://developer.chrome.com/docs/lighthouse/pwa/is-on-https/\">Does not use HTTPS</a> (Chrome Lighthouse)</li>\n</ul>"
           },
           "code": {
             "title": "Code",
-            "content": "<p>nginx redirect HTTP to HTTPS:</p><div class=\"language-yaml highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code>server {\n  listen 80;\n  server_name example.gov www.example.gov;\n  return 301 https://$host$request_uri;\n}\n</code></pre></div></div>"
+            "content": "<p>nginx redirect HTTP to HTTPS:</p><div class=\"language-yaml highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code>server {\n  listen 80;\n  server_name example.gov www.example.gov;\n  return 301 https://$host$request_uri;\n}\n</code></pre></div></div><p>Avoid mixed content by loading all subresources over HTTPS:</p><div class=\"language-html highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code>&lt;!-- Fail: mixed content over plain HTTP --&gt;\n&lt;img src=&quot;http://cdn.example.gov/seal.png&quot; alt=&quot;Agency seal&quot;&gt;\n&lt;script src=&quot;http://cdn.example.gov/app.js&quot;&gt;&lt;/script&gt;\n\n&lt;!-- Pass: all subresources use HTTPS --&gt;\n&lt;img src=&quot;https://cdn.example.gov/seal.png&quot; alt=&quot;Agency seal&quot;&gt;\n&lt;script src=&quot;https://cdn.example.gov/app.js&quot;&gt;&lt;/script&gt;\n</code></pre></div></div>"
           }
         },
         "relatedLinks": {}
