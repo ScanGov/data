@@ -9,9 +9,12 @@ import fontAwesomePlugin from '@11ty/font-awesome'
 import { PurgeCSS } from 'purgecss'
 import * as fs from 'fs'
 import * as path from 'path'
+import plainLanguage from './_config/plain-language.js'
 
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function (eleventyConfig) {
+  // {% abbr %} and {% term %} shortcodes (WCAG 3.1.3, 3.1.4)
+  eleventyConfig.addPlugin(plainLanguage)
 
   eleventyConfig.addPlugin(fontAwesomePlugin)
   eleventyConfig.addPlugin(pluginSyntaxHighlight, { preAttributes: { tabindex: 0 } })
@@ -23,6 +26,15 @@ export default async function (eleventyConfig) {
   // Passthrough: site assets
   eleventyConfig.addPassthroughCopy({ './public/': '/' })
   eleventyConfig.addPassthroughCopy('CNAME')
+
+  // Code blocks can scroll sideways, so each <pre> takes keyboard focus to
+  // let keyboard users scroll it (WCAG 2.1.1).
+  eleventyConfig.addTransform('focusable-pre', function (content) {
+    if ((this.page.outputPath || '').endsWith('.html')) {
+      return content.replace(/<pre(?=[\s>])(?![^>]*\btabindex=)/g, '<pre tabindex="0"')
+    }
+    return content
+  })
 
   // Passthrough: data files — preserve all existing URLs
   const dataFiles = [

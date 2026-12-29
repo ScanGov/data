@@ -6,13 +6,17 @@
     "check": "node scripts/check-standards.js",
     "build": "npx @11ty/eleventy --quiet",
     "start": "npx @11ty/eleventy --serve --quiet",
-    "debug": "cross-env DEBUG=Eleventy* npx @11ty/eleventy"
+    "debug": "cross-env DEBUG=Eleventy* npx @11ty/eleventy",
+    "serve": "node scripts/serve-site.mjs",
+    "a11y": "ramp-check"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",
     "@11ty/eleventy-plugin-rss": "^3.0.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
-    "cross-env": "^10.1.0"
+    "@playwright/test": "1.63.0",
+    "cross-env": "^10.1.0",
+    "ramp-check": "github:Mayor-s-Office-of-Innovation/ramp-check#ca23f40"
   },
   "dependencies": {
     "@11ty/font-awesome": "github:aaronhans/eleventy-plugin-font-awesome",

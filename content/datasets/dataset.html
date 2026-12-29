@@ -56,7 +56,7 @@ permalink: /datasets/{{ dataset.slug }}/
             <i class="fa-regular fa-clipboard"></i>
           </button>
           {% if f.type == 'csv' %}
-          <div class="table-responsive dataset-preview">
+          <div class="table-responsive dataset-preview" tabindex="0" role="region" aria-label="{{ dataset.title }} data preview, scrollable">
             <table class="table table-sm table-bordered small" id="csv-table-{{ loop.index }}" aria-label="{{ dataset.title }} data preview">
               <thead id="csv-head-{{ loop.index }}"></thead>
               <tbody id="csv-body-{{ loop.index }}"></tbody>
@@ -78,7 +78,7 @@ permalink: /datasets/{{ dataset.slug }}/
     <!-- Data dictionary -->
     {% if dataset.fields and dataset.fields.length %}
     <h2 class="mt-4 mb-2">Data dictionary</h2>
-    <div class="table-responsive">
+    <div class="table-responsive" tabindex="0" role="region" aria-label="Data dictionary for {{ dataset.title }}, scrollable">
       <table class="table table-sm table-bordered mb-5 small">
         <caption class="visually-hidden">Data dictionary for {{ dataset.title }}</caption>
         <thead>

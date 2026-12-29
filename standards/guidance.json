@@ -70,16 +70,216 @@
       {
         "displayName": "Viewport meta tag",
         "url": "/viewport"
+      },
+      {
+        "displayName": "[aria-*] attributes match their roles",
+        "url": "/aria-allowed-attr"
+      },
+      {
+        "displayName": "button, link, and menuitem elements have accessible names",
+        "url": "/aria-command-name"
+      },
+      {
+        "displayName": "ARIA attributes are used as specified for the element's role",
+        "url": "/aria-conditional-attr"
+      },
+      {
+        "displayName": "Deprecated ARIA roles were not used",
+        "url": "/aria-deprecated-role"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
+        "url": "/aria-hidden-body"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] elements do not contain focusable descendents",
+        "url": "/aria-hidden-focus"
+      },
+      {
+        "displayName": "ARIA input fields have accessible names",
+        "url": "/aria-input-field-name"
+      },
+      {
+        "displayName": "ARIA meter elements have accessible names",
+        "url": "/aria-meter-name"
+      },
+      {
+        "displayName": "ARIA progressbar elements have accessible names",
+        "url": "/aria-progressbar-name"
+      },
+      {
+        "displayName": "Elements use only permitted ARIA attributes",
+        "url": "/aria-prohibited-attr"
+      },
+      {
+        "displayName": "[role]s have all required [aria-*] attributes",
+        "url": "/aria-required-attr"
+      },
+      {
+        "displayName": "Elements with an ARIA [role] that require children to contain a specific [role] have all required children",
+        "url": "/aria-required-children"
+      },
+      {
+        "displayName": "[role]s are contained by their required parent element",
+        "url": "/aria-required-parent"
+      },
+      {
+        "displayName": "[role] values are valid",
+        "url": "/aria-roles"
+      },
+      {
+        "displayName": "ARIA toggle fields have accessible names",
+        "url": "/aria-toggle-field-name"
+      },
+      {
+        "displayName": "ARIA tooltip elements have accessible names",
+        "url": "/aria-tooltip-name"
+      },
+      {
+        "displayName": "[aria-*] attributes have valid values",
+        "url": "/aria-valid-attr-value"
+      },
+      {
+        "displayName": "[aria-*] attributes are valid and not misspelled",
+        "url": "/aria-valid-attr"
+      },
+      {
+        "displayName": "Buttons have an accessible name",
+        "url": "/button-name"
+      },
+      {
+        "displayName": "The page contains a heading, skip link, or landmark region",
+        "url": "/bypass"
+      },
+      {
+        "displayName": "Background and foreground colors have a sufficient contrast ratio",
+        "url": "/color-contrast"
+      },
+      {
+        "displayName": "<dl>'s contain only properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+        "url": "/definition-list"
+      },
+      {
+        "displayName": "Definition list items are wrapped in <dl> elements",
+        "url": "/dlitem"
+      },
+      {
+        "displayName": "Document has a <title> element",
+        "url": "/document-title"
+      },
+      {
+        "displayName": "ARIA IDs are unique",
+        "url": "/duplicate-id-aria"
+      },
+      {
+        "displayName": "No form fields have multiple labels",
+        "url": "/form-field-multiple-labels"
+      },
+      {
+        "displayName": "<frame> or <iframe> elements have a title",
+        "url": "/frame-title"
+      },
+      {
+        "displayName": "<html> element has a [lang] attribute",
+        "url": "/html-has-lang"
+      },
+      {
+        "displayName": "<html> element has a valid value for its [lang] attribute",
+        "url": "/html-lang-valid"
+      },
+      {
+        "displayName": "<html> element has an [xml:lang] attribute with the same base language as the [lang] attribute",
+        "url": "/html-xml-lang-mismatch"
+      },
+      {
+        "displayName": "Image elements have [alt] attributes",
+        "url": "/image-alt"
+      },
+      {
+        "displayName": "Input buttons have discernible text",
+        "url": "/input-button-name"
+      },
+      {
+        "displayName": "<input type=\"image\"> elements have [alt] text",
+        "url": "/input-image-alt"
+      },
+      {
+        "displayName": "Form elements have associated labels",
+        "url": "/label"
+      },
+      {
+        "displayName": "Links are distinguishable without relying on color",
+        "url": "/link-in-text-block"
+      },
+      {
+        "displayName": "Links have a discernible name",
+        "url": "/link-name"
+      },
+      {
+        "displayName": "Lists contain only <li> elements and script supporting elements (<script> and <template>)",
+        "url": "/list"
+      },
+      {
+        "displayName": "List items (<li>) are contained within <ul>, <ol> or <menu> parent elements",
+        "url": "/listitem"
+      },
+      {
+        "displayName": "The document does not use <meta http-equiv=\"refresh\">",
+        "url": "/meta-refresh"
+      },
+      {
+        "displayName": "[user-scalable=\"no\"] is not used in the <meta name=\"viewport\"> element and the [maximum-scale] attribute is not less than 5",
+        "url": "/meta-viewport"
+      },
+      {
+        "displayName": "<object> elements have alternate text",
+        "url": "/object-alt"
+      },
+      {
+        "displayName": "Select elements have associated label elements",
+        "url": "/select-name"
+      },
+      {
+        "displayName": "Cells in a <table> element that use the [headers] attribute refer to table cells within the same table",
+        "url": "/td-headers-attr"
+      },
+      {
+        "displayName": "<th> elements and elements with [role=\"columnheader\"/\"rowheader\"] have data cells they describe",
+        "url": "/th-has-data-cells"
+      },
+      {
+        "displayName": "[lang] attributes have a valid value",
+        "url": "/valid-lang"
+      },
+      {
+        "displayName": "<video> elements contain a <track> element with [kind=\"captions\"]",
+        "url": "/video-caption"
+      },
+      {
+        "displayName": "Elements with visible text labels have matching accessible names",
+        "url": "/label-content-name-mismatch"
+      },
+      {
+        "displayName": "Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption",
+        "url": "/table-fake-caption"
+      },
+      {
+        "displayName": "<td> elements in a large <table> have one or more table headers",
+        "url": "/td-has-header"
       }
     ],
     "about": {
       "title": "About",
-      "content": "<p>The Department of Justice issued a rule (“Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities”) requiring state and local governments to make their websites and mobile apps accessible to people with disabilities (WCAG 2.1, Level AA). This rule, effective April 24, 2024, specifies technical standards to ensure equal access to online services. Governments have until April 2026 or April 2027, depending on their size, to comply.</p>"
+      "content": "<p>The Department of Justice issued a rule (“Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities”) requiring state and local governments to make their websites and mobile apps accessible to people with disabilities (WCAG 2.1, Level AA). This rule, published April 24, 2024, specifies technical standards to ensure equal access to online services. Governments that serve 50,000 or more people have until April 26, 2027 to comply. Smaller governments and special districts have until April 26, 2028.</p>"
     },
     "links": [
       {
         "link": "https://www.federalregister.gov/documents/2024/04/24/2024-07758/nondiscrimination-on-the-basis-of-disability-accessibility-of-web-information-and-services-of-state",
         "text": "Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities | Federal Register"
+      },
+      {
+        "link": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+        "text": "Fact sheet on the web rule and compliance dates | ADA.gov"
       },
       {
         "link": "https://www.justice.gov/",
@@ -490,6 +690,223 @@
     "audio": "https://docs.scangov.org/assets/audio/security-txt.mp3"
   },
   {
+    "key": "section-508",
+    "displayName": "Section 508",
+    "featured": true,
+    "description": "Federal accessibility requirements for websites and technology.",
+    "topics": [
+      "accessibility"
+    ],
+    "standards": [
+      {
+        "displayName": "[aria-*] attributes match their roles",
+        "url": "/aria-allowed-attr"
+      },
+      {
+        "displayName": "button, link, and menuitem elements have accessible names",
+        "url": "/aria-command-name"
+      },
+      {
+        "displayName": "ARIA attributes are used as specified for the element's role",
+        "url": "/aria-conditional-attr"
+      },
+      {
+        "displayName": "Deprecated ARIA roles were not used",
+        "url": "/aria-deprecated-role"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
+        "url": "/aria-hidden-body"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] elements do not contain focusable descendents",
+        "url": "/aria-hidden-focus"
+      },
+      {
+        "displayName": "ARIA input fields have accessible names",
+        "url": "/aria-input-field-name"
+      },
+      {
+        "displayName": "ARIA meter elements have accessible names",
+        "url": "/aria-meter-name"
+      },
+      {
+        "displayName": "ARIA progressbar elements have accessible names",
+        "url": "/aria-progressbar-name"
+      },
+      {
+        "displayName": "Elements use only permitted ARIA attributes",
+        "url": "/aria-prohibited-attr"
+      },
+      {
+        "displayName": "[role]s have all required [aria-*] attributes",
+        "url": "/aria-required-attr"
+      },
+      {
+        "displayName": "Elements with an ARIA [role] that require children to contain a specific [role] have all required children",
+        "url": "/aria-required-children"
+      },
+      {
+        "displayName": "[role]s are contained by their required parent element",
+        "url": "/aria-required-parent"
+      },
+      {
+        "displayName": "[role] values are valid",
+        "url": "/aria-roles"
+      },
+      {
+        "displayName": "ARIA toggle fields have accessible names",
+        "url": "/aria-toggle-field-name"
+      },
+      {
+        "displayName": "ARIA tooltip elements have accessible names",
+        "url": "/aria-tooltip-name"
+      },
+      {
+        "displayName": "[aria-*] attributes have valid values",
+        "url": "/aria-valid-attr-value"
+      },
+      {
+        "displayName": "[aria-*] attributes are valid and not misspelled",
+        "url": "/aria-valid-attr"
+      },
+      {
+        "displayName": "Buttons have an accessible name",
+        "url": "/button-name"
+      },
+      {
+        "displayName": "The page contains a heading, skip link, or landmark region",
+        "url": "/bypass"
+      },
+      {
+        "displayName": "Background and foreground colors have a sufficient contrast ratio",
+        "url": "/color-contrast"
+      },
+      {
+        "displayName": "<dl>'s contain only properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+        "url": "/definition-list"
+      },
+      {
+        "displayName": "Definition list items are wrapped in <dl> elements",
+        "url": "/dlitem"
+      },
+      {
+        "displayName": "Document has a <title> element",
+        "url": "/document-title"
+      },
+      {
+        "displayName": "ARIA IDs are unique",
+        "url": "/duplicate-id-aria"
+      },
+      {
+        "displayName": "No form fields have multiple labels",
+        "url": "/form-field-multiple-labels"
+      },
+      {
+        "displayName": "<frame> or <iframe> elements have a title",
+        "url": "/frame-title"
+      },
+      {
+        "displayName": "<html> element has a [lang] attribute",
+        "url": "/html-has-lang"
+      },
+      {
+        "displayName": "<html> element has a valid value for its [lang] attribute",
+        "url": "/html-lang-valid"
+      },
+      {
+        "displayName": "<html> element has an [xml:lang] attribute with the same base language as the [lang] attribute",
+        "url": "/html-xml-lang-mismatch"
+      },
+      {
+        "displayName": "Image elements have [alt] attributes",
+        "url": "/image-alt"
+      },
+      {
+        "displayName": "Input buttons have discernible text",
+        "url": "/input-button-name"
+      },
+      {
+        "displayName": "<input type=\"image\"> elements have [alt] text",
+        "url": "/input-image-alt"
+      },
+      {
+        "displayName": "Form elements have associated labels",
+        "url": "/label"
+      },
+      {
+        "displayName": "Links are distinguishable without relying on color",
+        "url": "/link-in-text-block"
+      },
+      {
+        "displayName": "Links have a discernible name",
+        "url": "/link-name"
+      },
+      {
+        "displayName": "Lists contain only <li> elements and script supporting elements (<script> and <template>)",
+        "url": "/list"
+      },
+      {
+        "displayName": "List items (<li>) are contained within <ul>, <ol> or <menu> parent elements",
+        "url": "/listitem"
+      },
+      {
+        "displayName": "The document does not use <meta http-equiv=\"refresh\">",
+        "url": "/meta-refresh"
+      },
+      {
+        "displayName": "[user-scalable=\"no\"] is not used in the <meta name=\"viewport\"> element and the [maximum-scale] attribute is not less than 5",
+        "url": "/meta-viewport"
+      },
+      {
+        "displayName": "<object> elements have alternate text",
+        "url": "/object-alt"
+      },
+      {
+        "displayName": "Select elements have associated label elements",
+        "url": "/select-name"
+      },
+      {
+        "displayName": "Cells in a <table> element that use the [headers] attribute refer to table cells within the same table",
+        "url": "/td-headers-attr"
+      },
+      {
+        "displayName": "<th> elements and elements with [role=\"columnheader\"/\"rowheader\"] have data cells they describe",
+        "url": "/th-has-data-cells"
+      },
+      {
+        "displayName": "[lang] attributes have a valid value",
+        "url": "/valid-lang"
+      },
+      {
+        "displayName": "<video> elements contain a <track> element with [kind=\"captions\"]",
+        "url": "/video-caption"
+      },
+      {
+        "displayName": "Tables use <caption> instead of cells with the [colspan] attribute to indicate a caption",
+        "url": "/table-fake-caption"
+      },
+      {
+        "displayName": "<td> elements in a large <table> have one or more table headers",
+        "url": "/td-has-header"
+      }
+    ],
+    "about": {
+      "title": "About",
+      "content": "<p>Section 508 of the Rehabilitation Act requires federal agencies to make their websites, documents, and other technology accessible to people with disabilities. It covers federal employees and the public. The standards use Web Content Accessibility Guidelines (WCAG) 2.0, Level A and Level AA.</p>"
+    },
+    "links": [
+      {
+        "link": "https://www.section508.gov/",
+        "text": "Section508.gov | General Services Administration"
+      },
+      {
+        "link": "https://www.access-board.gov/ict/",
+        "text": "Revised 508 Standards and 255 Guidelines | U.S. Access Board"
+      }
+    ]
+  },
+  {
     "key": "sitemaps-org",
     "displayName": "sitemaps.org",
     "featured": true,
@@ -512,6 +929,119 @@
       {
         "link": "https://www.sitemaps.org/",
         "text": "sitemaps.org"
+      }
+    ]
+  },
+  {
+    "key": "wai-aria",
+    "displayName": "WAI-ARIA",
+    "featured": true,
+    "description": "Labels that help screen readers understand web pages.",
+    "topics": [
+      "accessibility"
+    ],
+    "standards": [
+      {
+        "displayName": "[aria-*] attributes match their roles",
+        "url": "/aria-allowed-attr"
+      },
+      {
+        "displayName": "Uses ARIA roles only on compatible elements",
+        "url": "/aria-allowed-role"
+      },
+      {
+        "displayName": "button, link, and menuitem elements have accessible names",
+        "url": "/aria-command-name"
+      },
+      {
+        "displayName": "ARIA attributes are used as specified for the element's role",
+        "url": "/aria-conditional-attr"
+      },
+      {
+        "displayName": "Deprecated ARIA roles were not used",
+        "url": "/aria-deprecated-role"
+      },
+      {
+        "displayName": "Elements with role=\"dialog\" or role=\"alertdialog\" have accessible names",
+        "url": "/aria-dialog-name"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] is not present on the document <body>",
+        "url": "/aria-hidden-body"
+      },
+      {
+        "displayName": "[aria-hidden=\"true\"] elements do not contain focusable descendents",
+        "url": "/aria-hidden-focus"
+      },
+      {
+        "displayName": "ARIA input fields have accessible names",
+        "url": "/aria-input-field-name"
+      },
+      {
+        "displayName": "ARIA meter elements have accessible names",
+        "url": "/aria-meter-name"
+      },
+      {
+        "displayName": "ARIA progressbar elements have accessible names",
+        "url": "/aria-progressbar-name"
+      },
+      {
+        "displayName": "Elements use only permitted ARIA attributes",
+        "url": "/aria-prohibited-attr"
+      },
+      {
+        "displayName": "[role]s have all required [aria-*] attributes",
+        "url": "/aria-required-attr"
+      },
+      {
+        "displayName": "Elements with an ARIA [role] that require children to contain a specific [role] have all required children",
+        "url": "/aria-required-children"
+      },
+      {
+        "displayName": "[role]s are contained by their required parent element",
+        "url": "/aria-required-parent"
+      },
+      {
+        "displayName": "[role] values are valid",
+        "url": "/aria-roles"
+      },
+      {
+        "displayName": "ARIA toggle fields have accessible names",
+        "url": "/aria-toggle-field-name"
+      },
+      {
+        "displayName": "ARIA tooltip elements have accessible names",
+        "url": "/aria-tooltip-name"
+      },
+      {
+        "displayName": "ARIA treeitem elements have accessible names",
+        "url": "/aria-treeitem-name"
+      },
+      {
+        "displayName": "[aria-*] attributes have valid values",
+        "url": "/aria-valid-attr-value"
+      },
+      {
+        "displayName": "[aria-*] attributes are valid and not misspelled",
+        "url": "/aria-valid-attr"
+      },
+      {
+        "displayName": "ARIA IDs are unique",
+        "url": "/duplicate-id-aria"
+      }
+    ],
+    "about": {
+      "title": "About",
+      "content": "<p>Accessible Rich Internet Applications (WAI-ARIA) is a World Wide Web Consortium (W3C) standard. It adds roles and labels to web code so screen readers can explain menus, dialogs, buttons, and other page elements. Use standard HTML first. Use WAI-ARIA only when HTML cannot do the job, because wrong labels can make a page harder to use.</p>"
+    },
+    "links": [
+      {
+        "link": "https://www.w3.org/TR/wai-aria-1.2/",
+        "text": "Accessible Rich Internet Applications (WAI-ARIA) 1.2 | W3C"
+      },
+      {
+        "link": "https://www.w3.org/WAI/ARIA/apg/",
+        "text": "ARIA Authoring Practices Guide | W3C"
       }
     ]
   },
@@ -805,8 +1335,8 @@
         "text": "World Wide Web Consortium"
       },
       {
-        "link": "https://www.w3.org/TR/WCAG21/",
-        "text": "Web Content Accessibility Guidelines (WCAG) 2.1 (W3C)"
+        "link": "https://www.w3.org/TR/WCAG22/",
+        "text": "Web Content Accessibility Guidelines (WCAG) 2.2 (W3C)"
       },
       {
         "link": "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
